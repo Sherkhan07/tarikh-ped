@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ойлау баспалдағы</title>
+<meta name="claude:search" content="Тарих мұғалімдеріне арналған педагогикалық қолданба: сабақты бес қадаммен құрастырады — тақырып, оқу мақсаты (Блум деңгейін автоматты анықтау), тарихи концептілер, әдіс-тәсілдер, дайын ҚМЖ, рубрика, саралау, оқушыға жұмыс парағы және сабақ сапасының 100 балдық талдауы. Жоғарғы мәзірде Блум таксономиясы, Әдісті таңдау (әдістер күшті және әлсіз жақтарымен), Тарихи концептілер, Тапсырмалар жинағы, Әдіс-тәсілдер жинағы және Сабақ параметрлері. Хронология ойыны мен жоба туралы бет бар. Анықтамалықта Блум таксономиясы, концептілер, Қазақстан тарихы дәуірлерінің 3D карусельі; жинақта әдістер мен тапсырмалар; сынып құралдарында көрсету режимі, таймер, оқушы таңдау дөңгелегі. Lesson planner, Bloom's taxonomy, teacher toolkit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1c1f);--ink:light-dark(#13201f,#e8f1ef);--mut:light-dark(#4a5d5a,#a3b7b3);
+--pan:light-dark(#edf5f3,#11292d);--line:light-dark(#d3e2de,#23403f);--card:light-dark(#ffffff,#0f2427);
+--teal:light-dark(#0d5c63,#08383d);--teal2:light-dark(#127a80,#2aa3a8);--gold:#e8b430;--red:#c2412b;
+--sky1:light-dark(#0d5c63,#061f24);--hill1:light-dark(#8fd0c6,#1a5a5c);--hill2:light-dark(#5aa89c,#154846);--grd:light-dark(#e6c47a,#6b5426)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.08;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(30px,3.8vw,48px)}h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:19px;font-weight:500}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+button,input,textarea,select{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.alt{background:var(--pan)}
+.note{font-size:13px;color:var(--mut)}
+.view{display:none}.view.on{display:block}
+/* nav */
+nav{background:var(--bg);border-bottom:1px solid var(--line);z-index:30}
+nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.brand{font-family:Unbounded,sans-serif;font-weight:700;font-size:17px;text-decoration:none;display:flex;gap:10px;align-items:center;flex:none}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px;color:var(--mut)}
+.links a:hover{background:var(--pan);color:var(--ink)}
+.links a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.links a.cta{background:var(--teal);color:#fff;margin-left:auto}
+.links a.cta[aria-current=page]{box-shadow:inset 0 0 0 2px var(--gold)}
+nav .row2n{padding-top:0;padding-bottom:8px}
+.links{width:100%}
+.links2{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links2 a{flex:none;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px;color:var(--mut);font-weight:500}
+.links2 a:hover,.links2 a[aria-current=page]{color:var(--ink);background:var(--pan)}
+@media(min-width:900px){nav{position:sticky;top:0}}
+@media(max-width:760px){nav .in{flex-wrap:wrap;gap:4px}.links2{margin-left:0;width:100%}.links a.cta{margin-left:0}}
+.subnav{display:flex;gap:6px;overflow-x:auto;margin:0 0 24px;border-bottom:1px solid var(--line)}
+.subnav a{flex:none;text-decoration:none;padding:12px 14px;font-weight:600;color:var(--mut);border-bottom:3px solid transparent;min-height:44px}
+.subnav a[aria-current=true]{color:var(--ink);border-color:var(--gold)}
+/* hero */
+.hero{background:var(--teal);color:#fff;padding-bottom:0;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .txt{padding-bottom:clamp(36px,5vw,72px)}
+.hero p{color:#d6efec;font-size:18px}
+#h3d{position:relative;touch-action:pan-y}
+#h3d canvas{display:block;width:100%;cursor:grab}
+#hero-art{width:100%;height:auto;display:block}
+.hint3d{position:absolute;right:10px;bottom:12px;font-size:13px;background:#00000040;padding:4px 10px;border-radius:99px;pointer-events:none}
+.tip3d{position:absolute;pointer-events:none;background:#fff;color:#13201f;font-size:14px;font-weight:600;padding:6px 10px;border-radius:8px;box-shadow:0 6px 20px #0004;transform:translate(-50%,-130%);white-space:nowrap;display:none}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:10px;border:0;font-weight:600;text-decoration:none;cursor:pointer}
+.b.g{background:var(--gold);color:#1d1a10}.b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffff88}
+.b.t{background:var(--teal);color:#fff}.b.l{background:var(--pan);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.b.sm{min-height:40px;padding:6px 14px;font-size:15px}
+.b:disabled{opacity:.45;cursor:default}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:28px}
+.stats div{font-size:14px;color:#cdebe7}.stats b{display:block;font-family:Unbounded,sans-serif;font-size:30px;color:#fff;line-height:1.1}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr}.hero .txt{padding-bottom:0}}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0;counter-reset:h}
+.how div{padding:18px 18px 18px 0;border-top:6px solid var(--c);margin-right:12px}
+.how b{display:block;font-family:Unbounded,sans-serif;font-size:17px;margin-bottom:4px}
+.how span{color:var(--mut);font-size:15px}
+.entry{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.entry a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.entry a:hover{border-color:var(--teal2)}
+.entry b{display:block;font-size:18px;margin-bottom:4px}
+.entry span{color:var(--mut);font-size:15px}
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip .dot{width:10px;height:10px;border-radius:50%;flex:none}
+.tag{display:inline-block;font-size:13px;padding:2px 9px;border-radius:99px;background:var(--pan);border:1px solid var(--line);margin:2px 4px 2px 0}
+.lv{color:#fff;border:0}
+.sub{font-weight:600;margin:16px 0 6px;font-size:15px;display:block}
+.qs{margin:0;padding-left:20px}.qs li{margin:3px 0}
+.ex{background:var(--card);border-left:4px solid var(--gold);padding:12px 16px;border-radius:0 10px 10px 0;margin-top:8px}
+input[type=search],input[type=text],textarea,select{width:100%;min-height:46px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+textarea{min-height:96px;resize:vertical;line-height:1.45}
+label.l{font-weight:600;display:block;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card h3{margin-bottom:6px}
+.card p{font-size:15px;color:var(--mut);margin-bottom:8px}
+.meta{font-size:13px;color:var(--mut);margin-bottom:8px}
+.task{background:var(--pan);border-radius:10px;padding:12px 14px;margin:8px 0}
+.toast{font-size:14px;color:var(--teal2);align-self:center}
+/* builder */
+.bwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:24px;align-items:start}
+@media(max-width:1000px){.bwrap{grid-template-columns:1fr}}
+.steps{display:flex;gap:6px;overflow-x:auto;margin-bottom:20px;padding-bottom:4px}
+.steps button{flex:1 0 auto;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px 8px 8px;cursor:pointer;min-height:52px;text-align:left;font-weight:600;font-size:15px}
+.steps i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-style:normal;background:var(--pan);font-family:Unbounded,sans-serif;font-size:14px;flex:none}
+.steps button.done i{background:var(--teal2);color:#fff}
+.steps button[aria-current=step]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.steps button[aria-current=step] i{background:var(--gold);color:#1d1a10}
+.spanel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,30px)}
+.spanel h2{font-size:clamp(22px,2.6vw,30px)}
+.snav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:10px}
+.tiles button{border:0;border-radius:12px;padding:14px;text-align:left;color:#fff;cursor:pointer;min-height:96px;background:linear-gradient(160deg,var(--c),#00000080 160%);display:flex;flex-direction:column;justify-content:space-between}
+.tiles small{opacity:.85;font-size:12.5px}
+.tiles b{font-size:15px;line-height:1.25}
+.det{font-size:15px;background:var(--pan);border-radius:10px;padding:12px 14px;margin:12px 0}
+.det b{color:var(--red)}
+.up{display:grid;gap:6px}
+.up button,.pre button{font-size:14px;min-height:40px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;cursor:pointer;text-align:left;display:flex;gap:8px;align-items:flex-start}
+.pre{display:flex;flex-wrap:wrap;gap:6px}.pre button{border-style:dashed}
+.up i{width:10px;height:10px;border-radius:50%;flex:none;margin-top:5px}
+.ladder{display:grid;gap:4px;margin:6px 0}
+.ladder div{display:flex;align-items:center;gap:10px;font-size:13px}
+.ladder span{height:10px;border-radius:5px;background:var(--line)}
+.ctog{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.ctog button{text-align:left;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:14px 16px;cursor:pointer}
+.ctog button[aria-pressed=true]{background:var(--pan);box-shadow:inset 0 0 0 2px var(--c)}
+.ctog b{display:block;font-size:16px;margin-bottom:4px}
+.ctog span{font-size:14px;color:var(--mut)}
+.ctog em{display:inline-block;font-style:normal;font-size:12.5px;margin-top:6px;color:var(--teal2);font-weight:600}
+.mstage{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;padding:16px;margin-bottom:14px}
+.mstage h3{font-weight:700;font-size:17px;margin-bottom:2px}
+.alts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.alts button{font-size:14px;min-height:38px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.alts button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pass{background:var(--teal);color:#fff;border-radius:16px;padding:20px}
+@media(min-width:1001px){.pass{position:sticky;top:124px}}
+.pass h3{font-weight:700;font-size:17px;margin-bottom:12px}
+.pass dl{margin:0;display:grid;gap:10px}
+.pass dt{font-size:12.5px;color:#cdebe7}
+.pass dd{margin:0;font-weight:600}
+.pass .tag{background:#ffffff18;border-color:#ffffff30;color:#fff}
+.pass ol{margin:0;padding-left:18px;font-weight:500}
+.pass svg{width:100%;max-width:240px;display:block;margin:8px auto 0}
+.prog{height:6px;border-radius:3px;background:#ffffff30;overflow:hidden;margin-bottom:14px}.prog i{display:block;height:100%;background:var(--gold)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 18px;overflow-x:auto}
+.tabs button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;min-height:44px;font-weight:600;cursor:pointer;color:var(--mut)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
+.kv{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:8px 18px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:6px}
+.kv dt{color:var(--mut);font-size:14px;font-weight:600}.kv dd{margin:0}
+@media(max-width:560px){.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:10px}}
+.stage{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.stage .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;font-family:Unbounded,sans-serif}
+.stage h4{margin:0 0 4px;font-size:17px}
+.stage .m{font-size:14px;color:var(--mut);margin-bottom:6px}
+.stage ul{margin:4px 0 0;padding-left:20px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--pan)}
+.abc{display:grid;gap:12px}
+.abc .card{border-left:6px solid var(--c)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+/* reference */
+.bloom{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:8px;perspective:900px;padding-top:10px}
+.pyr button{border:0;color:#fff;min-height:54px;border-radius:8px;cursor:pointer;font-weight:600;font-size:16px;display:flex;justify-content:space-between;align-items:center;padding:0 16px;transform:rotateX(18deg);box-shadow:0 10px 0 -2px #00000030,inset 0 4px 0 #ffffff40;transition:transform .2s}
+.pyr button small{font-weight:400;opacity:.85;font-size:13px}
+.pyr button:hover{transform:rotateX(0) translateY(-3px)}
+.pyr button[aria-pressed=true]{transform:rotateX(0) scale(1.05);box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--gold)}
+.panel{background:var(--pan);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.panel h3{font-size:24px;font-weight:700}
+@media(max-width:820px){.bloom{grid-template-columns:1fr}}
+.con{border-top:6px solid var(--c)}.con h3{font-weight:700}.con .k{font-size:15px;margin:0;padding-left:18px}
+.eras{background:#1b1410;color:#f6ecd9;border-radius:18px;padding:clamp(16px,3vw,32px)}
+.eras .lead{color:#d8c7a6}
+.stage3{position:relative;height:330px;perspective:1100px;overflow:hidden;margin:10px 0;touch-action:pan-y;outline:none}
+.ring{position:absolute;left:50%;top:24px;width:0;height:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.era{position:absolute;left:calc(var(--w) / -2);top:0;width:var(--w);height:260px;border:0;border-radius:16px;padding:18px;text-align:left;color:#fff;cursor:pointer;background:linear-gradient(160deg,var(--c),#00000099 140%);box-shadow:inset 0 0 0 1px #ffffff30;display:flex;flex-direction:column;justify-content:space-between;transition:opacity .5s;backface-visibility:hidden}
+.era .yr{font-size:13px;opacity:.9}.era h3{font-size:18px;font-weight:700;margin:0}.era svg{width:60px;height:60px}
+.era.on{box-shadow:inset 0 0 0 2px var(--gold),0 20px 40px #0008}
+.ectl{display:flex;justify-content:center;gap:10px;align-items:center}
+.ectl button{background:#ffffff18;color:#fff;border:1px solid #ffffff40;border-radius:50%;width:48px;height:48px;cursor:pointer;font-size:20px}
+.edots{display:flex;gap:6px}.edots i{width:8px;height:8px;border-radius:50%;background:#ffffff40}.edots i.on{background:var(--gold)}
+.eraInfo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;margin-top:22px;background:#ffffff0d;border-radius:16px;padding:clamp(18px,3vw,28px)}
+.eraInfo h3{font-size:24px;font-weight:700;color:#fff}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--gold)}
+.tl li{position:relative;padding:4px 0 10px 18px}
+.tl li::before{content:"";position:absolute;left:-7px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.eras .tag{background:#ffffff14;border-color:#ffffff30;color:#f6ecd9}
+.eras .ex{background:#ffffff10;color:#fff}
+@media(max-width:760px){.eraInfo{grid-template-columns:1fr}}
+/* library */
+.lhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.seg{display:flex;background:var(--pan);border-radius:12px;padding:4px;gap:4px}
+.seg a{text-decoration:none;padding:10px 18px;border-radius:9px;font-weight:600;color:var(--mut);min-height:44px;display:flex;align-items:center}
+.seg a[aria-current=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px #0002}
+.libw{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
+.fside summary{display:none;list-style:none;width:100%;justify-content:space-between}
+.fside summary::-webkit-details-marker{display:none}
+@media(min-width:901px){.fside{position:sticky;top:124px;max-height:calc(100vh - 140px);overflow:auto}}
+.fbody{display:grid;gap:18px}
+.fg b{display:block;font-size:13px;color:var(--mut);font-weight:600;margin-bottom:6px}
+.flist{display:grid;gap:2px}
+.flist button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:6px 10px;border:0;border-radius:8px;background:none;cursor:pointer;text-align:left;font-size:15px}
+.flist button:hover{background:var(--pan)}
+.flist button[aria-pressed=true]{background:var(--pan);font-weight:700;box-shadow:inset 3px 0 0 var(--c)}
+.flist i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.flist em{margin-left:auto;font-style:normal;font-size:13px;color:var(--mut)}
+.flist button:disabled{opacity:.4;cursor:default}
+.segf{display:flex;background:var(--pan);border-radius:10px;padding:3px;gap:3px}
+.segf button{flex:1;border:0;background:none;border-radius:8px;min-height:40px;cursor:pointer;font-size:14px;font-weight:600;color:var(--mut)}
+.segf button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0002}
+.srch input{min-height:44px}
+.rbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px;min-height:44px}
+.count{font-size:15px;color:var(--mut);font-weight:600}
+.atags{display:flex;gap:6px;flex-wrap:wrap}
+.atags button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:4px 10px;font-size:13.5px;cursor:pointer;min-height:32px}
+.tbox{margin-left:auto;display:flex;align-items:center;gap:8px;flex:1 1 260px;max-width:380px}
+.tbox label{font-size:14px;font-weight:600;color:var(--mut)}
+.tbox input{min-height:40px}
+.lgrp{margin-bottom:28px}
+.lgrp h3{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;margin:0 0 12px}
+.lgrp h3 i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.lgrp h3 small{font-family:Inter,sans-serif;font-weight:500;font-size:14px;color:var(--mut)}
+.lgrp .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+@media(max-width:900px){.libw{grid-template-columns:1fr;gap:14px}.fside summary{display:flex}.fside details[open] summary{margin-bottom:14px}.tbox{max-width:none;margin-left:0}}
+.flip{perspective:1200px;cursor:pointer}
+.fi{display:grid;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;height:100%}
+.flip.on .fi{transform:rotateY(180deg)}
+.fi>div{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.fi .bk{transform:rotateY(180deg);background:var(--teal);color:#fff;border:0}
+.fi .bk p{color:#e2f3f0}
+.turn{font-size:13px;font-weight:600;color:var(--teal2);margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.fi .bk .turn{color:var(--gold)}
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,26px)}
+.tool h3{font-weight:700}
+.wheelbox{position:relative;max-width:300px;margin:6px auto 12px}
+.wheelbox svg{width:100%;height:auto;display:block;transition:transform 4s cubic-bezier(.12,.8,.12,1)}
+.ptr{position:absolute;left:50%;top:-6px;transform:translateX(-50%);border-left:14px solid transparent;border-right:14px solid transparent;border-top:26px solid var(--red);z-index:2}
+.pick{font-family:Unbounded,sans-serif;font-size:24px;text-align:center;min-height:36px;color:var(--teal2)}
+.daisy{max-width:300px;margin:0 auto;display:block;width:100%;height:auto}
+.daisy g{cursor:pointer}.daisy g:hover ellipse,.daisy g.on ellipse{filter:brightness(1.15)}
+.lib{display:grid;gap:10px}
+.lib .row{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;flex-wrap:wrap}
+.lib .row b{display:block;font-size:17px}
+.lib .row span{font-size:13.5px;color:var(--mut)}
+.empty{text-align:center;padding:40px 16px;border:2px dashed var(--line);border-radius:16px;color:var(--mut)}
+/* present */
+#pres{position:fixed;inset:0;background:var(--teal);color:#fff;z-index:100;display:none;flex-direction:column;padding:clamp(16px,4vw,48px)}
+#pres.on{display:flex}
+#pres .top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+#pres .body{flex:1;overflow:auto;display:flex;flex-direction:column;justify-content:center;max-width:1100px;margin:0 auto;width:100%}
+#pres .kick{font-size:18px;color:var(--gold);font-weight:600}
+#pres h2{font-size:clamp(28px,4.4vw,56px)}
+#pres .big{font-size:clamp(20px,2.4vw,30px);line-height:1.4;max-width:none}
+#pres .timer{font-family:Unbounded,sans-serif;font-size:clamp(36px,6vw,72px)}
+#pres .bar{height:8px;background:#ffffff30;border-radius:4px;overflow:hidden}
+#pres .bar i{display:block;height:100%;background:var(--gold);width:0}
+#pres .foot{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+/* choose + pros/cons */
+.qz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px;background:var(--pan);border-radius:16px;padding:clamp(16px,3vw,24px);margin:20px 0 28px}
+.qz b{display:block;margin-bottom:8px}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-bottom:28px}
+.rc{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.rc .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.rc h3{font-weight:700;margin:0}
+.rc .pct{font-family:Unbounded,sans-serif;font-weight:700;font-size:22px;color:var(--teal2)}
+.mbar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.mbar i{display:block;height:100%;background:var(--teal2)}
+.rc p{margin:0;font-size:15px;color:var(--mut)}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:6px 0}
+.pc>div{border-radius:10px;padding:10px 12px;font-size:14px}
+.pc .pl{background:light-dark(#e3f3ef,#123a36)}.pc .mn{background:light-dark(#fbe9e5,#3a1d19)}
+.pc b{display:block;font-size:13px;margin-bottom:4px}.pc .pl b{color:#1d7a70}.pc .mn b{color:#b8382a}
+.pc ul{margin:0;padding-left:16px}.pc li{margin:2px 0}
+.bk .pc .pl,.bk .pc .mn{background:#ffffff14}.bk .pc .pl b{color:#9fe3d6}.bk .pc .mn b{color:#ffb4a6}
+@media(max-width:460px){.pc{grid-template-columns:1fr}}
+.qk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:20px;align-items:start;margin-top:20px}
+@media(max-width:900px){.qk{grid-template-columns:1fr}}
+.qk .form{background:var(--card);color:var(--ink);border-radius:16px;padding:clamp(18px,3vw,26px);display:grid;gap:16px}
+.qk .out{background:var(--card);color:var(--ink);border-radius:16px;padding:clamp(18px,3vw,26px)}
+.qm{display:grid;gap:8px;margin:8px 0 14px}
+.qm div{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:center;background:var(--pan);border-radius:10px;padding:8px 10px}
+.qm i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700;font-family:Unbounded,sans-serif;font-size:13px}
+.qm small{display:block;color:var(--mut);font-size:13px}
+/* audit */
+.aud{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:600px){.aud{grid-template-columns:1fr}}
+.gauge{text-align:center}.gauge svg{width:160px;height:160px}
+.gauge b{display:block;font-size:16px;margin-top:4px}
+.ai{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.ai .ic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px}
+.ai b{display:block}.ai span{font-size:14px;color:var(--mut)}
+.ai .pt{font-weight:700;font-size:14px;white-space:nowrap}
+/* worksheet */
+.paper{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:clamp(16px,4vw,40px);box-shadow:0 10px 30px #0001;font-family:Inter,sans-serif}
+.paper table{color:#111}
+/* game */
+.game{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:g}
+.game li{counter-increment:g;display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--pan);border:2px solid transparent;border-radius:12px;padding:8px 10px;cursor:grab;font-weight:500}
+.game li::before{content:counter(g);width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Unbounded,sans-serif;font-size:14px}
+.game li.ok{border-color:#2f8f86}.game li.bad{border-color:var(--red)}
+.game li.drag{opacity:.4}
+.game li em{font-style:normal;font-weight:700;color:var(--teal2);margin-left:8px}
+.game .mv{display:flex;gap:4px}.game .mv button{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:16px}
+/* about */
+.chain{display:flex;flex-wrap:wrap;gap:6px;margin-top:24px;font-size:15px}
+.chain span{background:#ffffff1f;padding:7px 13px;border-radius:99px}.chain i{font-style:normal;opacity:.7;align-self:center}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+.tri>div{border-top:6px solid var(--c);padding-top:14px}
+.tri h3{font-weight:700;font-size:22px}
+footer{background:var(--ink);color:var(--bg);font-size:14px}
+footer p{margin:0}
+@media(prefers-reduced-motion:reduce){.pyr button,.ring,.fi,.wheelbox svg,.era{transition:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav><div class="in">
+  <a class="brand" href="#home"><svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><rect x="0" y="20" width="30" height="6" rx="1.5" fill="#5fa8a0"/><rect x="4" y="13" width="22" height="6" rx="1.5" fill="#d99a1e"/><rect x="8" y="6" width="14" height="6" rx="1.5" fill="#d0632a"/><rect x="12" y="0" width="6" height="5" rx="1.5" fill="#b8382a"/></svg>Ойлау баспалдағы</a>
+  <div class="links2" id="links2">
+    <a href="#eras">Дәуірлер</a>
+    <a href="#tools">Сынып құралдары</a>
+    <a href="#my">Менің сабақтарым</a>
+    <a href="#about">Жоба туралы</a>
+  </div>
+</div>
+<div class="in row2n"><div class="links" id="links">
+    <a href="#bloom">Блум таксономиясы</a>
+    <a href="#choose">Әдісті таңдау</a>
+    <a href="#concepts">Тарихи концептілер</a>
+    <a href="#tasks">Тапсырмалар жинағы</a>
+    <a href="#methods">Әдіс-тәсілдер жинағы</a>
+    <a href="#build" class="cta">Сабақ параметрлері</a>
+</div></div></nav>
+
+<main>
+<!-- HOME -->
+<section class="view" id="v-home">
+  <header class="band hero"><div class="in">
+    <div class="txt">
+      <h1>Оқу мақсатынан тапсырмаға дейін — бес қадам</h1>
+      <p>Тарих мұғалімінің цифрлық көмекшісі. Тақырып пен оқу мақсатын жазыңыз — Блум деңгейі мен тарихи концептілер анықталады, әдіс-тәсілдер таңдалады, ҚМЖ, рубрика және саралау дайын болады.</p>
+      <div class="btns"><a class="b g" href="#build">Сабақ параметрлері</a><a class="b o" href="#choose">Әдісті таңдау</a></div>
+      <div class="stats"><div><b>6</b>Блум деңгейі</div><div><b>6</b>тарихи концепт</div><div><b>25</b>әдіс-тәсіл</div><div><b>10</b>тарихи дәуір</div></div>
+    </div>
+    <div id="h3d">
+      <svg id="hero-art" viewBox="0 0 600 470" role="img" aria-label="Дала үстіндегі Блум таксономиясының алты баспалдағы">
+        <defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--grd)"/><stop offset="1" stop-color="#c99a45"/></linearGradient></defs>
+        <circle cx="470" cy="92" r="46" fill="#f4c94e"/>
+        <path d="M0 300 L70 236 L120 262 L190 196 L250 250 L320 214 L390 258 L460 206 L530 248 L600 222 V470 H0Z" fill="var(--hill1)" opacity=".7"/>
+        <path d="M0 340 C90 300 170 322 250 306 C340 290 430 322 600 296 V470 H0Z" fill="var(--hill2)"/>
+        <path d="M0 392 C120 372 260 386 380 376 C470 370 540 380 600 374 V470 H0Z" fill="url(#gr)"/>
+        <g id="tiers"></g>
+      </svg>
+      <div class="tip3d" id="tip3d"></div>
+    </div>
+  </div></header>
+  <div class="band"><div class="in">
+    <h2>Қалай жұмыс істейді</h2>
+    <div class="how" id="how"></div>
+  </div></div>
+  <div class="band alt"><div class="in">
+    <h2>Не қажет?</h2>
+    <div class="entry">
+      <a href="#choose"><b>Әдісті таңдау</b><span>Төрт сұрақ — ең сай әдістер күшті және әлсіз жақтарымен.</span></a>
+      <a href="#bloom"><b>Блум таксономиясы</b><span>Деңгейлер, етістіктер, сұрақтар, тірек сөйлемдер.</span></a>
+      <a href="#concepts"><b>Тарихи концептілер</b><span>Тарихи ойлаудың алты кілті және олардың әдістері.</span></a>
+      <a href="#eras"><b>Дәуірлер</b><span>Қазақстан тарихының 10 дәуірі: оқиғалар, тұлғалар, дайын мақсаттар.</span></a>
+      <a href="#methods"><b>Әдіс-тәсілдер жинағы</b><span>25 әдіс: деңгей, концепт, жұмыс түрі бойынша сүзгі.</span></a>
+      <a href="#tasks"><b>Тапсырмалар жинағы</b><span>Сіздің тақырыпқа бейімделген дайын тапсырмалар.</span></a>
+      <a href="#tools"><b>Сынып құралдары</b><span>Көрсету режимі, таймер, оқушы таңдау, «Блум түймедағы».</span></a>
+      <a href="#my"><b>Менің сабақтарым</b><span>Сақталған сабақтарды қайта ашу.</span></a>
+      <a href="#tools"><b>Хронология ойыны</b><span>Оқиғаларды уақыт ретімен қою — тақтадағы сайыс.</span></a>
+      <a href="#about"><b>Жоба туралы</b><span>Идеяның мәселесі, шешімі, жаңалығы және ғылыми негізі.</span></a>
+    </div>
+    <div id="recent"></div>
+  </div></div>
+  <div class="band lesson" id="quick"><div class="in">
+    <h2>Сабақ параметрлері</h2>
+    <p class="lead">Тақырып пен оқу мақсатын енгізіңіз — Блум деңгейі, тарихи концептілер және әдіс-тәсілдер бірден анықталады.</p>
+    <div class="qk">
+      <div class="form">
+        <div><label class="l" for="q-topic">Сабақ тақырыбы</label><input type="text" id="q-topic"></div>
+        <div><label class="l" for="q-obj">Оқу мақсаты</label><textarea id="q-obj"></textarea><div class="hint">Мақсатты етістікпен аяқтаңыз: …атау, …түсіндіру, …салыстыру, …бағалау</div></div>
+      </div>
+      <div class="out" id="q-out"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- BUILD -->
+<section class="view band" id="v-build"><div class="in">
+  <h2>Сабақ параметрлері</h2>
+  <div class="steps" id="steps"></div>
+  <div class="bwrap">
+    <div class="spanel" id="spanel"></div>
+    <aside class="pass" id="pass" aria-label="Сабақ паспорты"></aside>
+  </div>
+</div></section>
+
+<!-- CHOOSE -->
+<section class="view band" id="v-choose"><div class="in">
+  <h2>Әдісті таңдау</h2>
+  <p class="lead">Төрт сұраққа жауап беріңіз — ең сай әдістер сәйкестік пайызымен, күшті және әлсіз жақтарымен ұсынылады.</p>
+  <div class="qz">
+    <div><b>1. Оқу мақсатының деңгейі қандай?</b><div class="chips" id="ch-l"></div></div>
+    <div><b>2. Қай тарихи концептіні ашасыз?</b><div class="chips" id="ch-c"></div></div>
+    <div><b>3. Жұмыс түрі қандай?</b><div class="chips" id="ch-f"></div></div>
+    <div><b>4. Әдіске қанша уақыт бар?</b><div class="chips" id="ch-t"></div></div>
+  </div>
+  <div id="ch-out"></div>
+</div></section>
+
+<!-- REFERENCE -->
+<section class="view band" id="v-ref"><div class="in">
+  <h2 id="refh">Блум таксономиясы</h2>
+  <div class="subnav" id="refnav" hidden><a href="#bloom" data-s="bloom">Блум таксономиясы</a><a href="#concepts" data-s="concepts">Тарихи концептілер</a><a href="#eras" data-s="eras">Дәуірлер</a></div>
+  <div data-sub="bloom">
+    <p class="lead">Алты ойлау деңгейі — қарапайым есте сақтаудан бағалауға дейін. Деңгейді таңдаңыз.</p>
+    <div class="bloom"><div class="pyr" id="pyr"></div><div class="panel" id="bpanel"></div></div>
+  </div>
+  <div data-sub="concepts">
+    <p class="lead">Тарихи ойлаудың алты кілті. Әр концепт өз сұрақтарын қояды және өз әдістерін талап етеді.</p>
+    <div class="grid" id="cons"></div>
+  </div>
+  <div data-sub="eras">
+    <div class="eras">
+      <p class="lead">Дәуірді айналдырып таңдаңыз — оқиғалар, тұлғалар, концептілер және дайын оқу мақсаты. Бір басумен сабақ құрастыруға жіберіледі.</p>
+      <div class="stage3" id="stage3" tabindex="0" aria-label="Дәуірлер карусельі, сол және оң бағыттауыштармен айналдырыңыз"><div class="ring" id="ring"></div></div>
+      <div class="ectl"><button type="button" id="eprev" aria-label="Алдыңғы дәуір">‹</button><div class="edots" id="edots"></div><button type="button" id="enext" aria-label="Келесі дәуір">›</button></div>
+      <div class="eraInfo" id="eraInfo"></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- LIBRARY -->
+<section class="view band" id="v-lib"><div class="in">
+  <div class="lhead">
+    <div><h2 style="margin:0" id="libh">Әдіс-тәсілдер жинағы</h2><p class="note" style="font-size:15px;margin:4px 0 0" id="libp">25 әдіс: қадамдары, күшті және әлсіз жақтары</p></div>
+    <div class="seg" id="libnav" role="tablist"><a href="#methods" data-s="methods">Әдіс-тәсілдер</a><a href="#tasks" data-s="tasks">Тапсырмалар</a></div>
+  </div>
+  <div class="libw">
+    <aside class="fside">
+      <details id="fdet" open>
+        <summary class="b l">Сүзгілер<span id="fcnt"></span></summary>
+        <div class="fbody">
+          <div class="srch"><input type="search" id="m-q" placeholder="Іздеу: SWOT, дереккөз…" aria-label="Әдісті іздеу"></div>
+          <div class="fg"><b>Блум деңгейі</b><div class="flist" id="fl-l"></div></div>
+          <div class="fg"><b>Тарихи концепт</b><div class="flist" id="fl-c"></div></div>
+          <div class="fg"><b>Жұмыс түрі</b><div class="segf" id="fl-f"></div></div>
+          <button type="button" class="b l sm" id="freset" style="width:100%">Сүзгіні тазалау</button>
+        </div>
+      </details>
+    </aside>
+    <div>
+      <div class="rbar">
+        <span class="count" id="fl-n" aria-live="polite"></span>
+        <div class="atags" id="atags"></div>
+        <div class="tbox" id="tbox"><label for="t-topic">Тақырып</label><input type="text" id="t-topic"></div>
+      </div>
+      <div id="lib-out"></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- TOOLS -->
+<section class="view band" id="v-tools"><div class="in">
+  <h2>Сынып құралдары</h2>
+  <p class="lead">Сабақ кезінде тақтаға шығаруға арналған құралдар.</p>
+  <div class="tools">
+    <div class="tool">
+      <h3>Сыныпқа көрсету</h3>
+      <p class="note" style="font-size:15px">Құрастырылған сабақ тақтада слайд болып ашылады: тапсырма, дескриптор және кері санайтын таймер.</p>
+      <div class="task" id="presInfo"></div>
+      <button type="button" class="b t" id="presOpen">Көрсету режимін ашу</button>
+    </div>
+    <div class="tool">
+      <h3>Кім жауап береді?</h3>
+      <div class="wheelbox"><div class="ptr"></div><svg id="wheel" viewBox="-100 -100 200 200" aria-label="Оқушылар дөңгелегі"></svg></div>
+      <div class="pick" id="pick" aria-live="polite"></div>
+      <div class="acts" style="margin-top:8px"><button type="button" class="b g" id="spin">Айналдыру</button><label style="display:flex;gap:8px;align-items:center;font-size:15px"><input type="checkbox" id="norep" style="width:20px;height:20px"> Қайталамау</label></div>
+      <label for="names" class="sub">Оқушылар тізімі (әр жолға бір есім)</label>
+      <textarea id="names"></textarea>
+      <div class="note">Тізімде үлгі есімдер тұр — өз сыныбыңызбен ауыстырыңыз.</div>
+    </div>
+    <div class="tool">
+      <h3>«Блум түймедағы»</h3>
+      <p class="note" style="font-size:15px">Жапырақты басыңыз — сабақ тақырыбы бойынша сұрақ шығады.</p>
+      <svg class="daisy" id="daisy" viewBox="-110 -110 220 220" aria-label="Блум түймедағы"></svg>
+      <div class="task" id="dq" style="min-height:84px"></div>
+    </div>
+    <div class="tool" style="grid-column:1/-1">
+      <h3>Хронология ойыны</h3>
+      <p class="note" style="font-size:15px">Қазақстан тарихының оқиғаларын ерте кезеңнен бастап ретімен қойыңыз: сүйреңіз немесе ↑ ↓ батырмаларын басыңыз, содан кейін «Тексеру».</p>
+      <div class="chips" id="gEra" style="margin-bottom:12px"></div>
+      <ol class="game" id="game"></ol>
+      <div class="acts"><button type="button" class="b t" id="gCheck">Тексеру</button><button type="button" class="b l" id="gNew">Жаңа раунд</button><span class="pick" id="gRes" style="font-size:20px;min-height:0" aria-live="polite"></span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- MY -->
+<section class="view band" id="v-my"><div class="in">
+  <h2>Менің сабақтарым</h2>
+  <p class="lead">Сақталған сабақтар осы браузерде тұрады. Ашсаңыз, сабақ құрастыру бетінде дайын күйде ашылады.</p>
+  <div class="btns" style="margin:0 0 20px"><button type="button" class="b t" id="newL">Жаңа сабақ</button></div>
+  <div class="lib" id="lib"></div>
+</div></section>
+
+<!-- ABOUT -->
+<section class="view" id="v-about">
+  <div class="band hero" style="padding-bottom:clamp(36px,5vw,64px)"><div class="in" style="display:block">
+    <h1 style="max-width:20ch">«Ойлау баспалдағы»: тарих сабағын оқу мақсатынан құру</h1>
+    <p style="max-width:62ch">Тарих мұғаліміне арналған цифрлық әдістемелік құрал. Ол оқу мақсатын, Блум таксономиясын, тарихи концептілерді, әдіс-тәсілдер мен бағалауды бір логикалық тізбекке біріктіреді.</p>
+    <div class="chain" aria-label="Құралдың логикасы"><span>Етістік</span><i>→</i><span>Блум деңгейі</span><i>→</i><span>Тарихи концепт</span><i>→</i><span>Әдіс</span><i>→</i><span>Тапсырма</span><i>→</i><span>Дескриптор</span><i>→</i><span>Сапа талдауы</span></div>
+  </div></div>
+  <div class="band"><div class="in">
+    <div class="tri">
+      <div style="--c:#c2412b"><h3>Мәселе</h3><p>Сабаққа дайындалғанда мұғалім оқу мақсатын, бағалау критерийін, әдіс пен тапсырманы бір-бірімен байланыстыруға көп уақыт жұмсайды. Тапсырмалар жиі есте сақтау деңгейінде қалып, жоғары деңгейлі ойлау мен тарихи концептілер жүйелі ашылмайды.</p></div>
+      <div style="--c:#0d5c63"><h3>Шешім</h3><p>Мұғалім тек тақырып пен оқу мақсатын жазады. Құрал мақсаттағы етістіктен ойлау деңгейін анықтап, концептілерге сай әдістерді таңдайды, тапсырма, дескриптор, ҚМЖ, рубрика, саралау және жұмыс парағын дайындайды, сабақ сапасын тексереді.</p></div>
+      <div style="--c:#e8b430"><h3>Жаңалығы</h3><ul class="qs"><li>Қазақ тілінде баяндауыш сөйлем соңында тұратынын ескеріп, мақсаттағы етістікті автоматты талдау</li><li>Блум деңгейлері мен тарихи концептілерді бір матрицада біріктіру</li><li>Сабақ сапасын 8 критерий бойынша автоматты талдау</li><li>Қазақстан тарихы дәуірлеріне негізделген дайын мазмұн мен ойын</li></ul></div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="in">
+    <div class="row2" style="gap:32px">
+      <div><h2>Ғылыми-әдістемелік негізі</h2><ul class="qs" style="font-size:17px">
+        <li>Б. Блумның оқу мақсаттары таксономиясы (1956) және оның жаңартылған нұсқасы (Л. Андерсон, Д. Кратвол, 2001)</li>
+        <li>П. Сексас пен Т. Мортонның тарихи ойлау концептілері (2013)</li>
+        <li>Жаңартылған білім беру мазмұны: оқу мақсаты, бағалау критерийі, дескриптор, критериалды бағалау</li>
+        <li>Белсенді оқыту, саралап оқыту және қалыптастырушы бағалау тәсілдері</li></ul></div>
+      <div><h2>Күтілетін нәтижелер</h2><ul class="qs" style="font-size:17px">
+        <li>Сабаққа дайындалу уақытының қысқаруы</li>
+        <li>Тапсырмалардың оқу мақсатымен және бағалау критерийімен сәйкестігі</li>
+        <li>Талдау, жинақтау, бағалау деңгейіндегі тапсырмалар үлесінің артуы</li>
+        <li>Оқушылардың тарихи ойлау дағдыларының жүйелі дамуы</li>
+        <li>Жас мұғалімдерге әдістемелік қолдау</li></ul></div>
+    </div>
+  </div></div>
+  <div class="band"><div class="in">
+    <h2>Қолдану алгоритмі</h2>
+    <div class="how" id="algo"></div>
+    <div class="btns"><a class="b t" href="#build">Сабақ параметрлеріне өту</a></div>
+  </div></div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:28px"><div class="in"><p>Ойлау баспалдағы — тарих пәні мұғалімдеріне арналған педагогикалық конструктор. Блум таксономиясы × тарихи концептілер × белсенді оқыту әдістері.</p></div></footer>
+
+<div id="pres" role="dialog" aria-modal="true" aria-label="Сыныпқа көрсету режимі">
+  <div class="top"><span id="pTopic" style="font-weight:600"></span><div style="display:flex;gap:8px"><button type="button" class="b o sm" id="pFull">Толық экран</button><button type="button" class="b g sm" id="pClose">Жабу</button></div></div>
+  <div class="body" id="pBody"></div>
+  <div class="foot">
+    <button type="button" class="b o" id="pPrev">‹ Алдыңғы</button>
+    <div style="flex:1;min-width:200px;display:grid;gap:6px"><div style="display:flex;align-items:center;gap:14px;justify-content:center"><span class="timer" id="pTime">00:00</span><button type="button" class="b g sm" id="pGo">Бастау</button><button type="button" class="b o sm" id="pReset">Қайта</button></div><div class="bar"><i id="pBar"></i></div></div>
+    <button type="button" class="b o" id="pNext">Келесі ›</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const L=[
+ {n:'Білу',c:'#5fa8a0',d:'Фактілерді, даталарды, тұлғалар мен атауларды еске түсіру және тану.',
+  v:['атау','тізімдеу','еске түсіру','табу','тану','белгілеу','жаттау'],
+  q:['Оқиға қашан болды?','Кім басқарды?','Қай жерде орын алды?','Бұл ұғым не деп аталады?'],
+  ss:['… жылы … болды','Бұл тұлға … болған','Негізгі ұғымдар: …'],
+  st:['ата','тізімде','еске','біл','жатта','таб','тауып','таны','белгіле'],
+  cr:'негізгі даталарды, тұлғаларды және оқиғаларды атайды',ob:'негізгі даталар мен тұлғаларды атау'},
+ {n:'Түсіну',c:'#2f8f86',d:'Мағынасын өз сөзімен түсіндіру, мысал келтіру, мазмұндау.',
+  v:['түсіндіру','сипаттау','мазмұндау','мысал келтіру','жіктеу','түйіндеу'],
+  q:['Неліктен бұлай болды деп ойлайсың?','Өз сөзіңмен түсіндіріп бер','Негізгі ой қандай?','Мысал келтір'],
+  ss:['Бұл оқиғаның мәні …','Басқаша айтқанда, …','Мысалы, …'],
+  st:['түсін','сипатта','мазмұнда','мысал','жікте','түйінде','баянда','сөзімен','әңгімеле'],
+  cr:'оқиғалардың мәнін өз сөзімен түсіндіреді және мысал келтіреді',ob:'негізгі оқиғалардың мәнін өз сөзімен түсіндіру'},
+ {n:'Қолдану',c:'#1d6f68',d:'Білімді жаңа жағдаятта қолдану: карта, уақыт сызығы, кесте, сызба.',
+  v:['қолдану','көрсету','картаға түсіру','хронологиялық реттеу','есептеу','пайдалану'],
+  q:['Картадан көрсет','Хронологиялық ретпен орналастыр','Бұл білімді қай жағдайда қолдануға болады?','Кестеге түсір'],
+  ss:['Картада … көрсетілген','Алдымен …, кейін …, соңында …','Бұл кестеден … көруге болады'],
+  st:['қолдан','пайдалан','көрсет','картаға','ретте','есепте','шеш','орында','кескінде','демонстра'],
+  cr:'білімін карта, уақыт сызығы немесе кесте арқылы жаңа жағдаятта қолданады',ob:'негізгі оқиғаларды уақыт сызығында және картада көрсету'},
+ {n:'Талдау',c:'#d99a1e',d:'Бөліктерге жіктеу, себеп-салдарын анықтау, салыстыру.',
+  v:['талдау','салыстыру','ажырату','себебін анықтау','топтастыру','зерттеу'],
+  q:['Себебі мен салдары қандай?','Ұқсастығы мен айырмашылығы неде?','Қандай факторлар әсер етті?','Бұл неге дәлел бола алады?'],
+  ss:['Басты себебі … болды, себебі …','…-мен салыстырғанда …','Бұл фактор … әкелді'],
+  st:['талда','салыстыр','ажырат','зертте','жүйеле','топтастыр','анықта','сарала'],
+  cr:'себеп-салдарлық байланыстарды анықтап, салыстырмалы талдау жасайды',ob:'себептері мен салдарын талдау'},
+ {n:'Жинақтау',c:'#d0632a',d:'Синтез: бөліктерді біріктіріп жаңа өнім құру — жоба, эссе, модель, жоспар.',
+  v:['құрастыру','жоспарлау','жобалау','ұсыну','болжау','жинақтау'],
+  q:['Егер … болмағанда, не өзгерер еді?','Қандай шешім ұсынасың?','Жаңа модель құрастыр','Бәрін біріктіріп қорытынды схема жаса'],
+  ss:['Менің ұсынысым: …','Егер … болса, онда …','Барлық деректерді біріктірсек, …'],
+  st:['құрастыр','жоспарла','жобала','ұсын','болжа','жинақта','әзірле','біріктір','модельде','жаса','жаз','шығар'],
+  cr:'ақпаратты біріктіріп, жаңа өнім (жоба, эссе, модель) құрастырады',ob:'дереккөздерді біріктіріп, шағын жоба ұсыну'},
+ {n:'Бағалау',c:'#b8382a',d:'Дәлелге сүйеніп пікір айту, маңыздылығын бағалау, қорытынды жасау.',
+  v:['бағалау','дәлелдеу','негіздеу','сыни баға беру','қорытынды жасау','маңыздылығын анықтау'],
+  q:['Сен қалай бағалайсың? Неге?','Қай дерек сенімдірек?','Оқиғаның маңыздылығы неде?','Қай көзқараспен келісесің?'],
+  ss:['Менің ойымша, … маңыздырақ, себебі …','Бұл дереккөз сенімді, өйткені …','Қорытындылай келе, …'],
+  st:['бағала','дәлелде','негізде','сыни','пікір','қорытынд','баға','тұжырым','дәйекте','қорға','маңыз'],
+  cr:'дәлелдерге сүйеніп, оқиғаның маңыздылығына негізделген баға береді',ob:'тарихи маңыздылығын дәлелдер негізінде бағалау'}
+];
+
+const C=[
+ {id:'cause',n:'Себеп пен салдар',c:'#c2412b',d:'Оқиғалардың алғышарттары мен нәтижелері арасындағы байланысты түсіну.',q:['Не себепті болды?','Қандай салдарға әкелді?','Қай себеп басты болды?'],st:['себеп','салдар','нәтиже','ықпал','алғышарт','әсер']},
+ {id:'change',n:'Өзгеріс және сабақтастық',c:'#127a80',d:'Не өзгерді, не сақталды, өзгеріс қандай қарқынмен жүрді.',q:['Не өзгерді?','Не сақталды?','Өзгеріс жылдам ба, баяу ма?'],st:['өзгер','сабақтас','даму','дамы','кезең','эволюц','үрдіс','трансформ','реформ']},
+ {id:'evid',n:'Дәлелдемелер',c:'#6a5acd',d:'Тарихи дереккөздерді сыни тұрғыда пайдалану және олардан қорытынды шығару.',q:['Дереккөзді кім, қашан жазған?','Қаншалықты сенімді?','Нені дәлелдейді?'],st:['дерек','дәлел','құжат','артефакт','жылнама','археолог','мұрағат','ескерткіш']},
+ {id:'sim',n:'Ұқсастық пен айырмашылық',c:'#d99a1e',d:'Әртүрлі кезеңдерді, аймақтарды, топтар мен тұлғаларды салыстыру.',q:['Ортақ белгілері қандай?','Неден ерекшеленеді?','Неге әртүрлі болды?'],st:['ұқсас','айырмашы','салыстыр','ортақ','ерекшел']},
+ {id:'sig',n:'Тарихи маңыздылық',c:'#2f8f86',d:'Оқиғаның, тұлғаның тарихтағы орны, ықпалы және бүгінгі мәні.',q:['Неге есте қалуы керек?','Кімге, қалай ықпал етті?','Бүгінгі мәні қандай?'],st:['маңыз','рөл','орны','үлес','мәні','ықпал']},
+ {id:'interp',n:'Интерпретация',c:'#8a4f9e',d:'Бір оқиғаға қатысты әртүрлі көзқарастар мен түсіндірмелерді салыстыру.',q:['Тарихшылар неге әртүрлі пікірде?','Қай түсіндірме дәлелдірек?','Автордың көзқарасы қандай?'],st:['интерпретац','көзқарас','пікір','түсіндірме','тарихнама','нұсқа','баға']}
+];
+const CN=Object.fromEntries(C.map(c=>[c.id,c]));
+
+const M=[
+ {id:'klaster',n:'Кластер',lv:[0,1],cn:['change','sig'],f:'Жеке',t:10,r:'Жұмыс парағы, түрлі түсті қаламдар',d:'Негізгі ұғымды ортаға жазып, онымен байланысты фактілерді тармақтап шығару.',s:['Тақтаға немесе параққа тақырыпты жазу','Тармақтар: тұлғалар, даталар, оқиғалар, себептер, нәтижелер','Әр тармаққа нақты ұғымдар жазу','Жұппен салыстырып толықтыру'],
+  task:T=>`«${T}» тақырыбын ортаға жазып, кластер құрыңыз: тұлғалар, даталар, оқиғалар, себептер, нәтижелер тармақтарының әрқайсысына кемінде 2 ұғым жазыңыз.`,ds:['Негізгі ұғымды ортаға жазады','Кемінде 5 тармақ құрады','Ұғымдарды дұрыс топтастырады']},
+ {id:'insert',n:'Инсерт',lv:[0,1],cn:['evid'],f:'Жеке',t:12,r:'Оқулық мәтіні, инсерт кестесі',d:'Мәтінді белгілер қойып оқу арқылы жаңа ақпаратты саналы меңгеру.',s:['Мәтінді белгілермен оқу: V, +, −, ?','Белгілерді кестеге түсіру','Сұрақтарды жұппен талқылау'],
+  task:T=>`«${T}» тақырыбы бойынша мәтінді оқып, белгі қойыңыз: V — білемін, + — жаңа ақпарат, − — басқаша ойлаған едім, ? — сұрағым бар. Әр бағанға кемінде 2 ой жазыңыз.`,ds:['Мәтінді белгілермен оқиды','Жаңа ақпаратты ажыратады','Кемінде бір сұрақ құрастырады']},
+ {id:'bbb',n:'Білемін – Білгім келеді – Білдім',lv:[0,1],cn:['change'],f:'Жеке',t:8,r:'Үш бағанды кесте',d:'Сабақ басында бар білімді белсендіріп, соңында жаңа білімді тұжырымдау.',s:['«Білемін» бағанын сабақ басында толтыру','«Білгім келеді» — зерттеу сұрақтары','«Білдім» — сабақ соңында'],
+  task:T=>`«${T}» бойынша үш бағанды кесте толтырыңыз: «Білемін» (сабаққа дейін), «Білгім келеді» (2 сұрақ), «Білдім» (сабақ соңында).`,ds:['Бұрынғы білімін жазады','Зерттеу сұрағын қояды','Жаңа білімін тұжырымдайды']},
+ {id:'senesin',n:'«Сенесің бе?»',lv:[0],cn:['evid'],f:'Жеке',t:6,r:'Тұжырымдар слайды',d:'Дұрыс және қате тұжырымдар арқылы фактілік білімді тексеру.',s:['Мұғалім 6 тұжырым оқиды','Оқушылар «Иә/Жоқ» деп белгілейді','Қате тұжырымдар түзетіледі'],
+  task:T=>`«${T}» тақырыбы бойынша 6 тұжырымға «Иә» немесе «Жоқ» деп жауап беріп, қате тұжырымдарды түзетіп жазыңыз.`,ds:['Дұрыс тұжырымдарды анықтайды','Қате тұжырымды түзетеді','Жауабын фактімен растайды']},
+ {id:'match',n:'Сәйкестендіру',lv:[0],cn:['cause'],f:'Жеке',t:7,r:'Карточкалар жиынтығы',d:'Даталарды, тұлғаларды, оқиғаларды өзара сәйкестендіру.',s:['Екі бағанды карточкалар дайындау','Жұптарды табу','Жауапты кілтпен тексеру'],
+  task:T=>`«${T}» тақырыбындағы даталарды, тұлғаларды және оқиғаларды сәйкестендіріңіз (6 жұп).`,ds:['Даталарды оқиғамен сәйкестендіреді','Тұлғаларды рөлімен сәйкестендіреді','Кемінде 5 жұпты дұрыс табады']},
+ {id:'tps',n:'Ойлан – жұптас – бөліс',lv:[1],cn:['interp','cause'],f:'Жұп',t:8,r:'Сұрақ жазылған слайд',d:'Жеке ойлану, жұппен талқылау және сыныпқа ортақ жауап ұсыну.',s:['Жеке ойлану (2 мин)','Жұппен талқылау (3 мин)','Сыныппен бөлісу'],
+  task:T=>`«${T}» бойынша сұраққа алдымен жеке ойланыңыз, содан соң жұппен талқылап, ортақ жауапты сыныпқа ұсыныңыз: «Бұл оқиға неліктен орын алды?»`,ds:['Жеке пікірін тұжырымдайды','Жұбының пікірін тыңдап толықтырады','Ортақ жауапты нақты түсіндіреді']},
+ {id:'jigsaw',n:'Джигсо (Ара)',lv:[1,2],cn:['change','evid'],f:'Топ',t:20,r:'4 бөлікке бөлінген мәтін, A3 парақ',d:'Әр оқушы тақырыптың бір бөлігінің «сарапшысы» болып, өз тобына үйретеді.',s:['Тақырыпты 4 бөлікке бөлу','Сарапшылар тобында меңгеру','Өз тобына оралып түсіндіру','Жалпы сызба құру'],
+  task:T=>`«${T}» тақырыбының бір бөлігін (алғышарттары, барысы, тұлғалары, нәтижелері) сарапшы ретінде меңгеріп, өз тобыңызға түсіндіріңіз және ортақ сызба құрыңыз.`,ds:['Өз бөлігінің негізгі фактілерін меңгереді','Топқа түсінікті етіп түсіндіреді','Ортақ сызбаға үлес қосады']},
+ {id:'timeline',n:'Уақыт сызығы',lv:[2],cn:['change','cause'],f:'Жеке',t:12,r:'Уақыт сызығының шаблоны',d:'Оқиғаларды хронологиялық ретпен орналастырып, өзгерістер динамикасын көру.',s:['Негізгі даталарды іріктеу','Сызыққа масштабпен орналастыру','Әр оқиғаға түсініктеме','Бетбұрыс кезеңді белгілеу'],
+  task:T=>`«${T}» тақырыбына қатысты 6–8 оқиғаны уақыт сызығына хронологиялық ретпен орналастырып, әрқайсысына бір сөйлеммен түсініктеме беріңіз және бетбұрыс кезеңді белгілеңіз.`,ds:['Оқиғаларды хронологиялық ретпен орналастырады','Даталарды дұрыс көрсетеді','Әр оқиғаға түсініктеме береді','Бетбұрыс кезеңді анықтайды']},
+ {id:'map',n:'Тарихи картамен жұмыс',lv:[2],cn:['change','evid'],f:'Жеке',t:12,r:'Контур карта, атлас',d:'Кеңістіктік ойлауды дамыту: аумақ, бағыт, қалаларды картаға түсіру.',s:['Контур картаны тарату','Нысандарды белгілеу','Шартты белгілер жасау','Картадан қорытынды шығару'],
+  task:T=>`Контур картаға «${T}» тақырыбына қатысты аумақтарды, қалаларды және бағыттарды белгілеп, шартты белгілер жүйесін құрыңыз. Картадан бір қорытынды жазыңыз.`,ds:['Нысандарды картаға дұрыс түсіреді','Шартты белгілерді қолданады','Картаға сүйеніп қорытынды жасайды']},
+ {id:'role',n:'Рөлдік ойын «Тұлғамен сұхбат»',lv:[2,4],cn:['interp','sig'],f:'Жұп',t:15,r:'Тұлға туралы анықтама',d:'Тарихи тұлғаның атынан сөйлеу арқылы дәуірді «ішінен» түсіну.',s:['Тұлғаны таңдау','Журналист 5 сұрақ дайындайды','Тұлға дерекке сүйеніп жауап береді','Сыныпқа көрсету'],
+  task:T=>`«${T}» тақырыбындағы тарихи тұлғамен сұхбат дайындаңыз: 5 сұрақ құрастырып, тұлға атынан фактілерге сүйеніп жауап беріңіз.`,ds:['Мазмұнды сұрақтар құрастырады','Жауаптарда тарихи фактілерді қолданады','Тұлғаның көзқарасын дәл береді']},
+ {id:'venn',n:'Венн диаграммасы',lv:[3],cn:['sim'],f:'Жұп',t:10,r:'Венн диаграммасының шаблоны',d:'Екі нысанның ұқсастықтары мен айырмашылықтарын көрнекі салыстыру.',s:['Салыстыру нысандарын анықтау','Ортасына ұқсастықтар','Екі жағына айырмашылықтар','Қорытынды сөйлем'],
+  task:T=>`Венн диаграммасы арқылы «${T}» тақырыбындағы екі нысанды (кезең, тұлға, мемлекет) салыстырыңыз: ұқсастықтарды ортасына, айырмашылықтарды екі жағына жазып, қорытынды жасаңыз.`,ds:['Кемінде 3 ұқсастық табады','Әр жақтан кемінде 3 айырмашылық жазады','Салыстыру критерийлерін анықтайды']},
+ {id:'tchart',n:'Т-кесте',lv:[3],cn:['sim','change'],f:'Жеке',t:8,r:'Т-кесте шаблоны',d:'Екі бағанды кесте арқылы қарама-қарсы жақтарды немесе өзгерісті талдау.',s:['Бағандарды атау','Мысалдар жазу','Қорытынды жасау'],
+  task:T=>`Т-кесте толтырыңыз: «${T}» кезеңіндегі «Не өзгерді?» және «Не сақталды?» бағандарына кемінде 4 мысалдан жазып, қорытынды жасаңыз.`,ds:['Өзгерістерді анықтайды','Сабақтастықты көрсетеді','Мысалдарға сүйеніп қорытынды жасайды']},
+ {id:'fish',n:'«Балық қаңқасы» (Фишбоун)',lv:[3],cn:['cause'],f:'Топ',t:15,r:'A3 парақ, маркерлер, стикерлер',d:'Мәселенің себептері мен дәлелдерін құрылымдап талдау.',s:['Басына — мәселе','Жоғарғы сүйектер — себептер','Төменгі сүйектер — дәлелдер','Құйрығына — қорытынды'],
+  task:T=>`«Балық қаңқасы» сызбасын толтырыңыз: басына — «${T}» мәселесі, жоғарғы сүйектерге — себептер, төменгі сүйектерге — фактілер мен дәлелдер, құйрығына — қорытынды.`,ds:['Мәселені нақты тұжырымдайды','Кемінде 3 себеп анықтайды','Әр себепті фактімен дәлелдейді','Қорытынды жасайды']},
+ {id:'swot',n:'SWOT (СВОТ) талдау',lv:[3,5],cn:['sig','interp'],f:'Топ',t:15,r:'SWOT кестесі, A3 парақ',d:'Құбылыстың күшті және әлсіз жақтарын, мүмкіндіктері мен қауіптерін жан-жақты талдау.',s:['S — күшті жақтары','W — әлсіз жақтары','O — мүмкіндіктер','T — қауіптер','Жалпы қорытынды'],
+  task:T=>`«${T}» бойынша SWOT-талдау жасаңыз: S — күшті жақтары, W — әлсіз жақтары, O — мүмкіндіктер, T — қауіптер. Әр бөлікке кемінде 2 дәлел келтіріп, жалпы қорытынды жазыңыз.`,ds:['Күшті және әлсіз жақтарын ажыратады','Мүмкіндіктер мен қауіптерді анықтайды','Әр тармақты дәлелдейді','Негізделген қорытынды жасайды']},
+ {id:'source',n:'Дереккөзді талдау «6 сұрақ»',lv:[3,5],cn:['evid','interp'],f:'Жұп',t:15,r:'Дереккөз үзіндісі',d:'Бастапқы және кейінгі дереккөздерді сыни тұрғыда сараптау.',s:['Кім жазған?','Қашан және қайда?','Қандай мақсатпен?','Кімге арналған?','Қандай ақпарат береді?','Қаншалықты сенімді?'],
+  task:T=>`«${T}» тақырыбына қатысты дереккөзді талдаңыз: Кім жазған? Қашан? Қандай мақсатпен? Кімге арналған? Қандай ақпарат береді? Қаншалықты сенімді? Жауабыңызды мәтіннен дәлелдеңіз.`,ds:['Дереккөздің авторы мен уақытын анықтайды','Мақсаты мен аудиториясын көрсетеді','Сенімділігін дәлелмен бағалайды']},
+ {id:'chain',n:'Себеп-салдар тізбегі «Домино»',lv:[3],cn:['cause'],f:'Жұп',t:10,r:'Домино карточкалары',d:'Оқиғалар тізбегін себеп → оқиға → салдар түрінде құру.',s:['Бастапқы себепті анықтау','Тізбекті құру','Байланыстырушы сөздерді қолдану','Ұзақ мерзімді нәтижені белгілеу'],
+  task:T=>`«${T}» бойынша «Домино» тізбегін құрыңыз: себеп → оқиға → салдар → ұзақ мерзімді нәтиже. Әр буынды «сондықтан», «соның нәтижесінде» сөздерімен байланыстырыңыз.`,ds:['Себептерді салдардан ажыратады','Тізбекті логикалық ретпен құрады','Ұзақ мерзімді нәтижені анықтайды']},
+ {id:'sinkwein',n:'Синквейн',lv:[4],cn:['sig'],f:'Жеке',t:7,r:'Синквейн үлгісі',d:'Тақырыптың мәнін бес жолға жинақтап шығармашылық түйін жасау.',s:['1 — зат есім','2 — сын есім','3 — етістік','4 — сөйлем','1 — синоним-түйін'],
+  task:T=>`«${T}» тақырыбына синквейн құрастырыңыз: 1 зат есім, 2 сын есім, 3 етістік, 4 сөзден тұратын сөйлем, 1 түйін сөз.`,ds:['Құрылымды сақтайды','Тақырыптың мәнін дәл береді','Түйін сөзді негіздейді']},
+ {id:'mindmap',n:'Постер / ментальді карта',lv:[4],cn:['change','cause'],f:'Топ',t:20,r:'A3 парақ, маркерлер',d:'Топпен ақпаратты біріктіріп, көрнекі өнім жасап қорғау.',s:['Құрылымды жоспарлау','Ақпаратты іріктеу','Постер жасау','2 минутта қорғау'],
+  task:T=>`Топпен «${T}» тақырыбы бойынша постер жасаңыз: алғышарттар, негізгі оқиғалар, тұлғалар, нәтижелер және тарихи маңызы. Постерді 2 минутта қорғаңыз.`,ds:['Негізгі бөліктерді толық қамтиды','Ақпаратты логикалық байланыстырады','Постерді дәлелді қорғайды']},
+ {id:'project',n:'Шағын жоба «Тарихи газет»',lv:[4],cn:['interp','evid'],f:'Топ',t:25,r:'Газет шаблоны, дереккөздер',d:'Дәуір туралы газет беті арқылы ақпаратты шығармашылық синтездеу.',s:['Рөлдерді бөлу','Басты жаңалық','Сұхбат және дереккөз үзіндісі','Авторлық пікір','Таныстыру'],
+  task:T=>`«${T}» дәуірінің «Тарихи газет» бетін әзірлеңіз: басты жаңалық, тұлғамен сұхбат, дереккөзден үзінді және авторлық пікір бағаны.`,ds:['Тарихи фактілерді дәл қолданады','Дереккөзден үзінді келтіреді','Дәуір көзқарасы мен қазіргі пікірді ажыратады']},
+ {id:'pops',n:'ПОПС-формула',lv:[5],cn:['interp','sig'],f:'Жеке',t:8,r:'ПОПС үлгісі',d:'Пікірді құрылымды түрде дәлелдеу: позиция, негіздеме, мысал, қорытынды.',s:['П — «Менің ойымша…»','О — «Себебі…»','П — «Мысалы…»','С — «Сондықтан…»'],
+  task:T=>`ПОПС-формула бойынша «${T}» туралы пікіріңізді жазыңыз: «Менің ойымша…», «Себебі…», «Мысалы…», «Сондықтан…».`,ds:['Нақты позиция ұстанады','Позициясын негіздейді','Тарихи мысал келтіреді','Қорытынды жасайды']},
+ {id:'diamond',n:'«Алмаз ранжирлеу»',lv:[5],cn:['sig','cause'],f:'Топ',t:12,r:'9 фактор карточкасы',d:'Факторларды маңыздылығы бойынша алмаз пішінінде реттеп, таңдауды негіздеу.',s:['9 фактор карточкасы','Алмаз пішіні 1–2–3–2–1','Топта келісу','Ең маңызды факторды негіздеу'],
+  task:T=>`«${T}» тақырыбына қатысты 9 факторды (себеп, тұлға, оқиға) «алмаз» пішінінде маңыздылығы бойынша орналастырыңыз (1–2–3–2–1) және ең маңызды факторды негіздеңіз.`,ds:['Факторларды маңыздылығы бойынша реттейді','Таңдауын дәлелдейді','Басқа топтың пікірімен салыстырады']},
+ {id:'debate',n:'Дебат',lv:[5],cn:['interp'],f:'Топ',t:20,r:'Тезис, дереккөздер, таймер',d:'Екі топ бір тезисті қорғап немесе жоққа шығарып, дәлелдер айтады.',s:['Тезисті жариялау','Дәлелдер дайындау','Кезекпен сөйлеу','Қорытынды және бағалау'],
+  task:T=>`Дебат: «${T} — тарихтағы бетбұрыс кезең». Бір топ тезисті қорғайды, екінші топ қарсы дәлел келтіреді. Әр дәлел дереккөзге сүйенуі керек.`,ds:['Тезисті нақты дәлелдейді','Қарсы дәлелге жауап береді','Дереккөзге сілтеме жасайды']},
+ {id:'essay',n:'Эссе (PEEL)',lv:[4,5],cn:['interp','evid'],f:'Жеке',t:20,r:'PEEL жадынамасы',d:'Тұжырым – дәлел – түсіндірме – байланыс құрылымымен жазбаша аргумент.',s:['P — тұжырым','E — дәлел','E — түсіндірме','L — байланыс/қорытынды'],
+  task:T=>`«${T}» тақырыбы бойынша PEEL құрылымымен шағын эссе (120–150 сөз) жазыңыз: тұжырым, дәлел, түсіндірме, қорытынды байланыс.`,ds:['Тұжырымды нақты жазады','Кемінде 2 дәлел келтіреді','Дәлелді түсіндіреді','Қорытындыны сұрақпен байланыстырады']},
+ {id:'hats',n:'Алты ойлау қалпағы',lv:[3,5],cn:['interp','sig'],f:'Топ',t:15,r:'Түрлі түсті қалпақ карточкалары',d:'Мәселені алты түрлі көзқарастан қарастыру.',s:['Ақ — фактілер','Қызыл — сезім','Қара — қиындықтар','Сары — артықшылықтар','Жасыл — жаңа идеялар','Көк — қорытынды'],
+  task:T=>`«Алты ойлау қалпағы»: топтар «${T}» тақырыбын түрлі қырынан қарастырады — ақ (фактілер), қызыл (сезім), қара (қиындықтар), сары (артықшылықтар), жасыл (жаңа идеялар), көк (қорытынды).`,ds:['Өз қалпағының көзқарасын сақтайды','Пікірін фактімен дәлелдейді','Жалпы қорытындыға үлес қосады']},
+ {id:'romashka',n:'«Блум түймедағы»',lv:[1,3,5],cn:['cause','interp','sig'],f:'Топ',t:12,r:'Түймедақ шаблоны',d:'Алты сұрақ түрі арқылы тақырыпты қарапайымнан күрделіге қарай зерттеу.',s:['Қарапайым сұрақ','Нақтылау сұрағы','Түсіндірмелі сұрақ','Шығармашылық сұрақ','Бағалау сұрағы','Практикалық сұрақ'],
+  task:T=>`«${T}» бойынша түймедақтың 6 жапырағына сұрақ құрастырып жауап беріңіз: қарапайым, нақтылау, түсіндірмелі, шығармашылық, бағалау және практикалық сұрақтар.`,ds:['Сұрақтың 6 түрін ажыратады','Әр түрге сай сұрақ құрастырады','Сұрақтарға толық жауап береді']}
+];
+
+const PC={
+ klaster:[['Бар білімді тез белсендіреді','Ұғымдар арасындағы байланысты көрнекі көрсетеді'],['Терең талдауға жетелемейді','Әлсіз оқушы тармақтарды бос қалдыруы мүмкін']],
+ insert:[['Мәтінді саналы оқуға үйретеді','Әр оқушының түсінігін көрсетеді'],['Ұзақ мәтінде уақыт көп кетеді','Белгілер формалды қойылуы мүмкін']],
+ bbb:[['Оқушыны өз сұрағын қоюға ынталандырады','Сабақтың басы мен соңын байланыстырады'],['«Білгім келеді» бағаны жиі бос қалады','Сабақ соңында уақыт жетпеуі мүмкін']],
+ senesin:[['Тез әрі қызықты фактілік тексеріс','Қате түсініктерді анықтайды'],['Кездейсоқ дұрыс жауап беру мүмкін','Тек есте сақтау деңгейін тексереді']],
+ match:[['Даталар мен тұлғаларды бекітеді','Тез тексеріледі'],['Себеп-салдарды түсінуді тексермейді','Карточка дайындауға уақыт кетеді']],
+ tps:[['Әр оқушы ойлануға уақыт алады','Ұялшақ оқушылар да қатысады'],['Жұптың біреуі ғана жұмыс істеуі мүмкін','Сынып шулы болуы мүмкін']],
+ jigsaw:[['Әр оқушы жауапкершілік алады','Көп материалды аз уақытта меңгертеді'],['Ұйымдастыру күрделі, уақыт көп кетеді','«Сарапшы» қателессе, бүкіл топ қате біледі']],
+ timeline:[['Хронологиялық ойлауды дамытады','Өзгеріс пен бетбұрыс кезеңдерді көрнекі етеді'],['Даталарды механикалық көшіруге айналуы мүмкін','Себеп-салдар байланысы көрінбей қалуы мүмкін']],
+ map:[['Кеңістіктік ойлауды дамытады','Оқиғаны нақты аумақпен байланыстырады'],['Контур карта мен атлас қажет','Әлсіз оқушыларға картада бағдарлау қиын']],
+ role:[['Тарихи эмпатия мен қызығушылық тудырады','Сөйлеу дағдысын дамытады'],['Фактілерден ауытқып, қиялға кетуі мүмкін','Дайындыққа уақыт көп кетеді']],
+ venn:[['Салыстыруды құрылымдайды','Көрнекі әрі түсінікті'],['Тек екі-үш нысанмен шектеледі','Айырмашылықтың себебін түсіндірмейді']],
+ tchart:[['Қарапайым, кез келген тақырыпқа сай','Өзгеріс пен сабақтастықты нақты ажыратады'],['Тек екі бағанмен шектеледі','Терең талдау үшін қосымша сұрақ қажет']],
+ fish:[['Себептерді жүйелеп, дәлелмен байланыстырады','Топтық талқылауды құрылымдайды'],['Себептердің маңыздылығын салыстырмайды','A3 парақ пен уақыт қажет']],
+ swot:[['Құбылысты жан-жақты қарастырады','Сыни және стратегиялық ойлауды дамытады'],['Мүмкіндік пен күшті жақ шатасып кетуі мүмкін','Тарихи оқиғаға бейімдеуді талап етеді']],
+ source:[['Тарихшы сияқты дереккөзбен жұмыс істетеді','Сенімділікті сыни бағалауға үйретеді'],['Сапалы дереккөз іріктеу қажет','Күрделі мәтін әлсіз оқушыға қиын']],
+ chain:[['Себеп-салдар логикасын айқындайды','Байланыстырушы сөздер арқылы тілді дамытады'],['Тарихты тым сызықтық етіп көрсетуі мүмкін','Көп себепті оқиғаны жеңілдетіп жібереді']],
+ sinkwein:[['Тақырыпты қысқа әрі шығармашылық түйіндейді','Аз уақыт алады'],['Терең білімді тексермейді','Құрылымы кейбір оқушыға қиын']],
+ mindmap:[['Ақпаратты біріктіруге үйретеді','Топтық жұмыс пен қорғау дағдысын дамытады'],['Көп уақыт пен материал қажет','Безендіру мазмұннан басым түсуі мүмкін']],
+ project:[['Шығармашылық синтез, дәуірге «ену»','Түрлі қабілетті оқушыларға рөл береді'],['Бір сабаққа сыймауы мүмкін','Бағалау критерийін нақты қою қажет']],
+ pops:[['Пікірді құрылымды дәлелдеуге үйретеді','Қысқа, кез келген тақырыпқа сай'],['Бір үлгідегі жауаптар шығуы мүмкін','Дәлелдің сапасы әлсіз болуы мүмкін']],
+ diamond:[['Маңыздылық туралы талқылау тудырады','Таңдауды негіздеуге үйретеді'],['Фактор карточкаларын алдын ала дайындау керек','Келіспеушілік уақытты созады']],
+ debate:[['Аргументтеу мен сөйлеу мәдениетін дамытады','Әртүрлі көзқарасты түсінуге үйретеді'],['Белсенді оқушылар басым болуы мүмкін','Ереже мен уақытты қатаң бақылау қажет']],
+ essay:[['Жазбаша аргумент дағдысын дамытады','Жиынтық бағалауға дайындайды'],['Көп уақыт алады','Тексеруге мұғалімнің уақыты көп кетеді']],
+ hats:[['Бір мәселені әр қырынан қарауға үйретеді','Әр оқушыға рөл береді'],['Рөлдерді түсіндіруге уақыт кетеді','Кейбір рөлдерде жауап таяз болады']],
+ romashka:[['Сұрақ қоюға үйретеді','Барлық деңгейді бір тапсырмада қамтиды'],['Сұрақ түрлерін ажырату алдымен қиын','Жауаптардың сапасы әртүрлі болады']]
+};
+const pc=m=>`<div class="pc"><div class="pl"><b>+ Күшті жағы</b><ul>${PC[m.id][0].map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="mn"><b>− Әлсіз жағы</b><ul>${PC[m.id][1].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`;
+
+const E=[
+ {n:'Тас және қола дәуірі',y:'б.з.б. VIII ғасырға дейін',c:'#8b6d4a',x:'Алғашқы адамдардың тұрақтары, Ботай мәдениетіндегі жылқы шаруашылығының ерте іздері, Андронов мәдениетінің қола металлургиясы.',ev:['Ботай қонысы — жылқы өсірудің ерте іздері','Андронов мәдениеті — қола металлургиясы','Бегазы-Дәндібай мәдениеті — сәулетті кесенелер'],p:['Ботай тұрғындары','Андронов тайпалары'],cn:['change','evid'],t:'Ботай мәдениеті',o:'Ботай мәдениетінің археологиялық деректері негізінде жылқыны қолға үйретудің маңыздылығын бағалау'},
+ {n:'Сақтар',y:'б.з.б. VIII–III ғасырлар',c:'#b8862b',x:'Көшпелі сақ тайпалары, «аң стиліндегі» өнер, Есік қорғанындағы «Алтын адам».',ev:['Есік қорғаны — «Алтын адам» (1969 ж. табылды)','Бесшатыр қорғандары','Тұмар патшайымның парсыларға қарсы күресі (Геродот дерегі)'],p:['Тұмар патшайым','Шырақ батыр'],cn:['evid','interp'],t:'Сақтар мәдениеті',o:'Сақтардың «аң стиліндегі» өнерін Есік қорғаны олжалары арқылы талдау'},
+ {n:'Ғұндар, үйсіндер, қаңлылар',y:'б.з.б. III ғ. – б.з. V ғ.',c:'#a0522d',x:'Алғашқы ірі көшпелі мемлекеттік бірлестіктер және Ұлы Жібек жолының пайда болуы.',ev:['Мөде шаньюй тұсындағы Ғұн мемлекеті','Жетісудағы Үйсін мемлекеті','Ұлы Жібек жолының ашылуы (б.з.б. II ғ.)'],p:['Мөде','Аттила'],cn:['change','sim'],t:'Ғұндар мен үйсіндер',o:'Ғұн және үйсін мемлекеттерінің саяси құрылымын салыстыру'},
+ {n:'Түрік дәуірі',y:'VI–XII ғасырлар',c:'#2f8f86',x:'Түрік қағанаты, Орхон-Енисей жазбалары, Қарахан мемлекеті, ислам мәдениеті мен қала өркениеті.',ev:['552 ж. — Түрік қағанатының құрылуы','Орхон-Енисей жазба ескерткіштері','X ғ. — Қарахан мемлекетінің исламды қабылдауы'],p:['Бумын қаған','Күлтегін','Әл-Фараби','Махмұд Қашқари'],cn:['evid','sig'],t:'Түрік қағанаты',o:'Күлтегін ескерткішіндегі мәтінді дереккөз ретінде талдау'},
+ {n:'Моңғол шапқыншылығы және Алтын Орда',y:'XIII–XV ғасырлар',c:'#5b4a8a',x:'Шыңғыс хан жорықтары, Жошы ұлысы, Ақ Орда, Моғолстан және Әбілқайыр хандығы.',ev:['1219–1220 жж. — Отырар қорғанысы','Жошы ұлысы (Алтын Орда)','Ақ Орда мен Моғолстан'],p:['Қайыр хан','Жошы','Орыс хан'],cn:['cause','change'],t:'Отырар қорғанысы',o:'Отырар қорғанысының себептері мен салдарын анықтау'},
+ {n:'Қазақ хандығы',y:'XV–XVIII ғасырлар',c:'#0d5c63',x:'Қазақ хандығының құрылуы, нығаюы, «Жеті жарғы», жоңғар шапқыншылығына қарсы күрес.',ev:['1465 ж. — Керей мен Жәнібек хандығы','Қасым хан — «Қасым ханның қасқа жолы»','Тәуке хан — «Жеті жарғы»','1723 ж. — «Ақтабан шұбырынды»','1729 ж. — Аңырақай шайқасы'],p:['Керей','Жәнібек','Қасым хан','Тәуке хан','Абылай хан'],cn:['cause','sig'],t:'Қазақ хандығының құрылуы',o:'Қазақ хандығы құрылуының себептері мен салдарын талдау'},
+ {n:'Ресей империясы құрамында',y:'XVIII–XIX ғасырлар',c:'#6b4f3a',x:'Отаршылдық саясат, хандық биліктің жойылуы, ұлт-азаттық көтерілістер, ағартушылар.',ev:['1731 ж. — Кіші жүз ханы Әбілқайырдың Ресей бодандығын қабылдауы','1822–1824 жж. — хандық биліктің жойылуы','1837–1847 жж. — Кенесары Қасымұлы көтерілісі','1867–1868 жж. — әкімшілік реформалар'],p:['Кенесары хан','Исатай Тайманұлы','Махамбет Өтемісұлы','Шоқан Уәлиханов','Абай Құнанбайұлы'],cn:['change','interp'],t:'Кенесары көтерілісі',o:'Кенесары Қасымұлы бастаған ұлт-азаттық көтерілістің маңыздылығын бағалау'},
+ {n:'Алаш қозғалысы',y:'1905–1920 жылдар',c:'#1d4e89',x:'Ұлттық интеллигенция, 1916 жылғы көтеріліс, Алаш партиясы мен Алашорда үкіметі.',ev:['1916 ж. — ұлт-азаттық көтеріліс','1917 ж. — Алаш партиясының құрылуы','1917 ж. желтоқсан — Алашорда үкіметі'],p:['Әлихан Бөкейхан','Ахмет Байтұрсынұлы','Міржақып Дулатұлы','Амангелді Иманов'],cn:['interp','evid'],t:'Алаш қозғалысы',o:'Алаш қайраткерлерінің ұлттық мемлекеттілікті қалпына келтірудегі рөлін дереккөздер негізінде бағалау'},
+ {n:'Кеңес дәуірі',y:'1920–1991 жылдар',c:'#9b2d2d',x:'Ұжымдастыру, ашаршылық, саяси қуғын-сүргін, соғыс жылдары, тың игеру, Желтоқсан оқиғасы.',ev:['1930–1933 жж. — ашаршылық','1937–1938 жж. — саяси қуғын-сүргін','1941–1945 жж. — Ұлы Отан соғысы','1954 ж. — тың игеру','1986 ж. — Желтоқсан оқиғасы'],p:['Тұрар Рысқұлов','Бауыржан Момышұлы','Әлия Молдағұлова','Дінмұхамед Қонаев'],cn:['cause','change'],t:'Тың игеру',o:'Тың игерудің Қазақстанның экономикасы мен демографиясына әсерін талдау'},
+ {n:'Тәуелсіз Қазақстан',y:'1991 жылдан бүгінге дейін',c:'#0f7f8a',x:'Егемен мемлекеттің қалыптасуы: ұлттық валюта, Конституция, жаңа елорда.',ev:['1991 ж. 29 тамыз — Семей ядролық полигонының жабылуы','1991 ж. 16 желтоқсан — Тәуелсіздік жариялануы','1993 ж. — ұлттық валюта теңге','1995 ж. — Конституция қабылдануы','1997 ж. — елорданың Ақмолаға көшуі'],p:[],cn:['change','sig'],t:'Тәуелсіз Қазақстанның қалыптасуы',o:'Тәуелсіздіктің алғашқы жылдарындағы негізгі өзгерістерді уақыт сызығында көрсету'}
+];
+const ICON=['M10 50 L32 14 L54 50Z M24 50 L32 36 L40 50','M32 8 a10 10 0 1 1 0.1 0 M18 56 L32 22 L46 56Z','M8 48 Q32 12 56 48 M20 48 L20 34 M44 48 L44 34','M14 56 V14 H50 V56 M22 24 H42 M22 32 H42 M22 40 H36','M8 44 Q20 20 32 32 T56 22 M8 52 H56','M10 50 V30 Q32 8 54 30 V50Z M26 50 V38 H38 V50','M8 54 H56 M14 54 V30 L32 16 L50 30 V54 M26 54 V40 H38 V54','M12 12 H52 V44 H32 L20 54 V44 H12Z M20 24 H44 M20 32 H38','M32 8 L38 26 H56 L42 36 L48 54 L32 44 L16 54 L22 36 L8 26 H26Z','M32 6 V58 M20 58 H44 M18 30 Q32 10 46 30 Q32 40 18 30Z'];
+
+const R=['«Бағдаршам» — жасыл, сары, қызыл карточкамен түсіну деңгейін көрсету','«Екі жұлдыз, бір тілек» — жұбының жұмысына 2 жетістік, 1 ұсыныс','«Шығу билеті» — «Бүгін мен … білдім, … әлі түсініксіз»','«3–2–1» — 3 факт, 2 қызықты ой, 1 сұрақ','«Аяқталмаған сөйлем» — «Бүгінгі сабақтың маңызы …»'];
+const FA=['Ауызша кері байланыс, «Бас бармақ»','Дескриптор бойынша өзара бағалау','Мұғалімнің сөзбен кері байланысы','Өзін-өзі бағалау'];
+const SEN=['Тірек сызба мен ұғымдар сөздігі','Көрнекілік: сурет, карта, хронология','Күшті оқушымен жұпта жұмыс','Тапсырманы шағын қадамдарға бөлу','Қосымша уақыт беру'];
+const DQ=[
+ {n:'Қарапайым',c:'#5fa8a0',q:T=>`«${T}» қашан және қай жерде болды? Оған кімдер қатысты?`},
+ {n:'Нақтылау',c:'#2f8f86',q:T=>`Сіз «${T}» халықтың өміріне қатты әсер етті деп айтқыңыз келді ме? Дұрыс түсіндім бе?`},
+ {n:'Түсіндірмелі',c:'#1d6f68',q:T=>`Неліктен «${T}» тарихта ерекше орын алады?`},
+ {n:'Шығармашылық',c:'#d99a1e',q:T=>`Егер «${T}» басқаша өрбігенде, тарих қалай өзгерер еді?`},
+ {n:'Бағалау',c:'#b8382a',q:T=>`«${T}» нәтижелерін қалай бағалайсыз? Оң және теріс жақтары қандай?`},
+ {n:'Практикалық',c:'#d0632a',q:T=>`«${T}» тәжірибесінен бүгінгі өмірге қандай сабақ алуға болады?`}
+];
+const P=[
+ {t:'Қазақ хандығының құрылуы',o:'Қазақ хандығы құрылуының себептері мен салдарын талдау'},
+ {t:'Ұлы Жібек жолы',o:'Ұлы Жібек жолының қала мәдениетінің дамуына ықпалын түсіндіру'},
+ {t:'Сақ тайпалары',o:'Сақ тайпаларының қоныстану аумағын картадан көрсету'},
+ {t:'Абылай хан',o:'Абылай хан туралы негізгі фактілерді атау'}
+];
+const STEPS=['Тақырып','Оқу мақсаты','Концептілер','Әдістер','Дайын сабақ'];
+const NAMES='Айгерім\nНұрлан\nДана\nЕрасыл\nМадина\nТемірлан\nАружан\nДиас\nАқбота\nАлинұр';
+
+let S={topic:P[0].t,obj:P[0].o,ml:null,cons:null,seed:0,bl:3,fl:{l:-1,c:'',f:''},q:'',era:5,tab:0,names:NAMES,dq:-1,step:0,cls:'7',dur:45,pick:[null,null,null],refl:null};
+try{const s=JSON.parse(localStorage.getItem('ob-v2')||localStorage.getItem('ob-v1')||'null');if(s)S={...S,...s,fl:{...S.fl,...(s.fl||{})},pick:Array.isArray(s.pick)?s.pick:[null,null,null]}}catch(e){}
+let LIB=[];try{LIB=JSON.parse(localStorage.getItem('ob-lib')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('ob-v2',JSON.stringify(S))}catch(e){}};
+const saveLib=()=>{try{localStorage.setItem('ob-lib',JSON.stringify(LIB))}catch(e){}};
+
+const words=t=>t.toLowerCase().split(/[\s.,;:!?()«»"'\-–—\/0-9]+/).filter(Boolean);
+function detect(o){const w=words(o);let best=null;w.forEach((x,i)=>L.forEach((l,k)=>{if(l.st.some(s=>x.startsWith(s))&&(!best||i>best.i||(i===best.i&&k>best.k)))best={i,k,w:x}}));return best}
+const dcons=o=>{const t=o.toLowerCase();return C.filter(c=>c.st.some(s=>t.includes(s))).map(c=>c.id)};
+const T=()=>S.topic.trim()||'Тақырып';
+const lvl=()=>{const d=detect(S.obj);return S.ml!=null?S.ml:(d?d.k:1)};
+const cons=()=>new Set(S.cons??dcons(S.obj));
+const lvTags=m=>m.lv.map(k=>`<span class="tag lv" style="background:${L[k].c}">${L[k].n}</span>`).join('');
+const cnTags=m=>m.cn.map(c=>`<span class="tag">${CN[c].n}</span>`).join('');
+const chip=(k,v,label,on,dot)=>`<button type="button" class="chip" data-k="${k}" data-v="${v}" aria-pressed="${on}">${dot?`<span class="dot" style="background:${dot}"></span>`:''}${label}</button>`;
+const resetPlan=()=>{S.pick=[null,null,null];S.seed=0};
+
+/* ---------- plan ---------- */
+function plan(){
+  const lv=lvl(),cs=cons(),cm=m=>m.cn.filter(c=>cs.has(c)).length,sc=m=>(m.lv.includes(lv)?10:0)+cm(m)*3;
+  const by=(f,s)=>M.filter(f).sort((a,b)=>s(b)-s(a)||a.lv[0]-b.lv[0]);
+  const lo=Math.min(lv,1),hl=Math.min(lv+1,5),al=Math.max(lv-1,0);
+  const lists=[by(m=>m.lv.some(x=>x<=lo),cm),by(m=>m.lv.includes(lv),sc),by(m=>m.lv.includes(hl),sc)];
+  const used=new Set(),ms=lists.map((li,i)=>{let m=S.pick[i]&&M.find(x=>x.id===S.pick[i]);if(!m){const c=li.filter(x=>!used.has(x.id)).slice(0,3);m=c.length?c[S.seed%c.length]:null}if(m)used.add(m.id);return m});
+  const sa=by(m=>m.lv.includes(al),cm).find(x=>!used.has(x.id));
+  const mins=S.dur==40?[2,5,16,12,5]:[2,6,18,13,6];
+  const nm=['Қызығушылықты ояту','Негізгі тапсырма',lv<5?'Саралау: жоғары деңгей':'Саралау: тереңдету'];
+  const lk=[ms[0]?Math.min(...ms[0].lv):0,lv,hl];
+  const note=['Бар білімді белсендіру',`Оқу мақсатының деңгейі: ${L[lv].n}`,`Қабілетті оқушыларға: ${L[hl].n}`];
+  return {lv,cs,hl,al,sa,lists,mins,
+    st:ms.map((m,i)=>({i,n:nm[i],m,min:mins[i+1],time:mins[i+1]+' мин',lk:lk[i],note:note[i]})).filter(s=>s.m),
+    r:R[S.refl!=null?S.refl:S.seed%R.length]};
+}
+
+/* ---------- router ---------- */
+const ROUTES={home:'home',build:'build',choose:'choose',bloom:'ref',concepts:'ref',eras:'ref',methods:'lib',tasks:'lib',tools:'tools',my:'my',about:'about'};
+let cur='';
+function route(){
+  let h=location.hash.slice(1);if(!ROUTES[h])h='home';
+  const v=ROUTES[h];
+  $$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
+  $$('#links a,#links2 a').forEach(a=>{if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(v==='ref')$('#refh').textContent={bloom:'Блум таксономиясы',concepts:'Тарихи концептілер',eras:'Қазақстан тарихының дәуірлері'}[h];
+  if(v==='lib'){$('#libh').textContent=h==='tasks'?'Тапсырмалар жинағы':'Әдіс-тәсілдер жинағы';$('#libp').textContent=h==='tasks'?'Сіздің тақырыпқа бейімделген тапсырмалар мен дескрипторлар':'25 әдіс: қадамдары, күшті және әлсіз жақтары'}
+  if(v==='choose')renderChoose();
+  if(v==='ref'){$$('#refnav a').forEach(a=>a.setAttribute('aria-current',a.dataset.s===h));$$('#v-ref [data-sub]').forEach(d=>d.hidden=d.dataset.sub!==h);if(h==='eras')requestAnimationFrame(renderEras)}
+  if(v==='lib'){$$('#libnav a').forEach(a=>a.setAttribute('aria-current',a.dataset.s===h));S.libt=h;$('#t-topic').value=S.topic;renderLib()}
+  if(v==='build')renderBuild();
+  if(v==='home'){renderRecent();renderQuick()}
+  if(v==='tools')renderTools();
+  if(v==='my')renderMy();
+  if(cur!==h)window.scrollTo(0,0);cur=h;
+}
+addEventListener('hashchange',route);
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+
+/* ---------- home ---------- */
+$('#how').innerHTML=[['Тақырып','Тақырыпты жазыңыз немесе дәуірден таңдаңыз',0],['Оқу мақсаты','Етістіктен Блум деңгейі анықталады',2],['Концептілер','Тарихи ойлаудың кілттері белгіленеді',3],['Әдістер','Үш кезеңге әдіс ұсынылады, ауыстыруға болады',4],['Дайын сабақ','ҚМЖ, рубрика, саралау, тақтаға көрсету',5]].map(([a,b,k])=>`<div style="--c:${L[k].c}"><b>${a}</b><span>${b}</span></div>`).join('');
+function renderRecent(){
+  $('#recent').innerHTML=LIB.length?`<h3 style="margin:32px 0 12px;font-weight:700">Соңғы сабақтар</h3><div class="lib">${LIB.slice(0,3).map((x,i)=>libRow(x,i)).join('')}</div>`:'';
+}
+
+/* ---------- 3D hero ---------- */
+{
+  let h='';
+  for(let k=0;k<6;k++){const w=440-k*60,x=318-w/2,y=400-k*48;
+    h+=`<rect x="${x}" y="${y}" width="${w}" height="46" rx="4" fill="${L[k].c}"/><rect x="${x+w*.8}" y="${y}" width="${w*.2}" height="46" fill="#000" opacity=".16"/><text x="${x+w*.42}" y="${y+30}" text-anchor="middle" fill="#fff" font-family="Unbounded, Inter, sans-serif" font-size="14" font-weight="700">${L[k].n}</text>`}
+  $('#tiers').innerHTML=h;
+}
+function hero3d(){
+  if(typeof THREE==='undefined')return;
+  const box=$('#h3d');let r;
+  try{r=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){return}
+  if(!r.getContext())return;
+  $('#hero-art').style.display='none';
+  r.setPixelRatio(Math.min(2,devicePixelRatio||1));
+  box.prepend(r.domElement);
+  r.domElement.setAttribute('aria-label','Үш өлшемді Блум пирамидасы: деңгейді басыңыз');
+  const hint=document.createElement('div');hint.className='hint3d';hint.textContent='Сүйреп айналдырыңыз · деңгейді басыңыз';box.append(hint);
+  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,200);
+  cam.position.set(0,9,25);cam.lookAt(0,3.4,0);
+  sc.add(new THREE.HemisphereLight(0xe6fbf7,0x8a6a2a,.95));
+  const dl=new THREE.DirectionalLight(0xfff0cc,.85);dl.position.set(9,15,10);sc.add(dl);
+  const W=new THREE.Group();sc.add(W);
+  const mat=(c,o)=>new THREE.MeshStandardMaterial({color:c,roughness:.8,...o});
+  const ground=new THREE.Mesh(new THREE.CylinderGeometry(15,15.5,.6,72),mat(0xdcb968,{roughness:1}));ground.position.y=-.3;W.add(ground);
+  const rim=new THREE.Mesh(new THREE.TorusGeometry(15.1,.12,8,96),mat(0xc2412b));rim.rotation.x=Math.PI/2;W.add(rim);
+  [[-10,-8,3.4],[9,-9,4.2],[1,-12,5],[11,5,2.2]].forEach(([x,z,s])=>{const h=new THREE.Mesh(new THREE.SphereGeometry(s,32,16,0,Math.PI*2,0,Math.PI/2),mat(0x5aa89c,{roughness:1}));h.position.set(x,0,z);h.scale.y=.42;W.add(h)});
+  const tiers=[];
+  const label=(t,c,w)=>{const cv=document.createElement('canvas');cv.width=Math.round(128*w);cv.height=128;const x=cv.getContext('2d');x.fillStyle=c;x.fillRect(0,0,cv.width,128);x.fillStyle='rgba(255,255,255,.28)';x.fillRect(0,0,cv.width,10);x.fillStyle='rgba(0,0,0,.12)';x.fillRect(0,118,cv.width,10);
+    const fs=Math.min(54,cv.width*.86/(t.length*.66));x.fillStyle='#fff';x.font=`700 ${fs}px Unbounded, Inter, sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(t,cv.width/2,68);
+    const tx=new THREE.CanvasTexture(cv);tx.anisotropy=4;return tx};
+  L.forEach((l,k)=>{const w=8.4-k*1.25;const side=mat(0xffffff,{map:label(l.n,l.c,w),roughness:.6}),top=mat(l.c,{roughness:.6});
+    const m=new THREE.Mesh(new THREE.BoxGeometry(w,1,w),[side,side,top,top,side,side]);m.position.y=k*1.04+.5;m.userData.k=k;W.add(m);tiers.push(m)});
+  const star=new THREE.Mesh(new THREE.OctahedronGeometry(.62),mat(0xf2c14e,{metalness:.55,roughness:.25,emissive:0x5a3a00}));star.position.y=7.6;W.add(star);
+  const yurt=new THREE.Group();yurt.position.set(-8.5,0,4.5);W.add(yurt);
+  const yb=new THREE.Mesh(new THREE.CylinderGeometry(1.35,1.35,1.2,32),mat(0xf6f1e6));yb.position.y=.6;yurt.add(yb);
+  const yr=new THREE.Mesh(new THREE.ConeGeometry(1.5,1,32),mat(0xffffff));yr.position.y=1.7;yurt.add(yr);
+  const yband=new THREE.Mesh(new THREE.TorusGeometry(1.37,.07,8,48),mat(0xc2412b));yband.rotation.x=Math.PI/2;yband.position.y=.95;yurt.add(yband);
+  const door=new THREE.Mesh(new THREE.BoxGeometry(.6,.85,.1),mat(0xa8452f));door.position.set(0,.43,1.33);yurt.add(door);
+  const n=180,pos=new Float32Array(n*3);for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,d=3+Math.random()*11;pos[i*3]=Math.cos(a)*d;pos[i*3+1]=Math.random()*10;pos[i*3+2]=Math.sin(a)*d}
+  const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  W.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0xffd166,size:.13,transparent:true,opacity:.85})));
+  W.rotation.y=-.5;
+  const ray=new THREE.Raycaster(),mv=new THREE.Vector2(),tip=$('#tip3d');
+  let drag=false,moved=0,lx=0,vel=0,hov=null,run=true;
+  const hit=e=>{const b=r.domElement.getBoundingClientRect();mv.x=(e.clientX-b.left)/b.width*2-1;mv.y=-(e.clientY-b.top)/b.height*2+1;ray.setFromCamera(mv,cam);const h=ray.intersectObjects(tiers)[0];return h?h.object:null};
+  const setHov=(o,e)=>{if(hov&&hov!==o)hov.material.forEach(m=>m.emissive.setHex(0));hov=o;if(o){o.material.forEach(m=>m.emissive.setHex(0x2a2a2a));const b=box.getBoundingClientRect();tip.style.display='block';tip.style.left=(e.clientX-b.left)+'px';tip.style.top=(e.clientY-b.top)+'px';tip.textContent=`${o.userData.k+1}. ${L[o.userData.k].n} — ${L[o.userData.k].v.slice(0,2).join(', ')}`}else tip.style.display='none'};
+  const cv=r.domElement;
+  cv.addEventListener('pointerdown',e=>{drag=true;moved=0;lx=e.clientX;cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener('pointermove',e=>{if(drag){const dx=e.clientX-lx;lx=e.clientX;moved+=Math.abs(dx);W.rotation.y+=dx*.01;vel=dx*.0006}else setHov(hit(e),e)});
+  cv.addEventListener('pointerup',e=>{drag=false;if(moved<6){const o=hit(e);if(o){S.bl=o.userData.k;save();go('bloom')}}});
+  cv.addEventListener('pointerleave',()=>setHov(null));
+  const size=()=>{const w=box.clientWidth;if(!w)return;const h=Math.round(w*.78);r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix();r.render(sc,cam)};
+  const ro=new ResizeObserver(size);ro.observe(box);
+  const io=new IntersectionObserver(es=>{run=es[0].isIntersecting});io.observe(box);
+  let t=0;
+  const loop=()=>{requestAnimationFrame(loop);if(!run)return;t+=.016;
+    if(!drag&&!reduce){W.rotation.y+=.0022+vel;vel*=.95}
+    star.rotation.y+=.02;star.position.y=7.6+Math.sin(t*1.6)*.18;
+    const a=pg.attributes.position.array;for(let i=1;i<a.length;i+=3){a[i]+=.008;if(a[i]>10)a[i]=0}pg.attributes.position.needsUpdate=true;
+    r.render(sc,cam)};
+  size();loop();
+}
+
+/* ---------- builder ---------- */
+const done=i=>[!!S.topic.trim(),!!detect(S.obj)||S.ml!=null,cons().size>0,true,true][i];
+function renderBuild(){
+  $('#steps').innerHTML=STEPS.map((s,i)=>`<button type="button" data-st="${i}" class="${i<4&&done(i)?'done':''}" ${S.step===i?'aria-current="step"':''}><i>${i<4&&done(i)&&S.step!==i?'✓':i+1}</i>${s}</button>`).join('');
+  const p=plan(),t=T(),lv=p.lv,cs=p.cs;let h='';
+  if(S.step===0){
+    h=`<h2>1. Сабақ тақырыбы</h2>
+     <div class="row2"><div style="grid-column:1/-1"><label class="l" for="f-topic">Тақырып</label><input type="text" id="f-topic" value="${esc(S.topic)}"></div>
+      <div><label class="l" for="f-cls">Сынып</label><select id="f-cls">${[5,6,7,8,9,10,11].map(c=>`<option ${S.cls==c?'selected':''}>${c}</option>`).join('')}</select></div>
+      <div><label class="l" for="f-dur">Сабақ ұзақтығы</label><select id="f-dur"><option value="45" ${S.dur==45?'selected':''}>45 мин</option><option value="40" ${S.dur==40?'selected':''}>40 мин</option></select></div></div>
+     <span class="sub" style="margin-top:22px">Немесе дәуірден бастаңыз — тақырып пен мақсат дайын келеді</span>
+     <div class="tiles">${E.map((e,i)=>`<button type="button" data-era="${i}" style="--c:${e.c}"><small>${e.y}</small><b>${e.t}</b></button>`).join('')}</div>`;
+  }else if(S.step===1){
+    const d=detect(S.obj);
+    h=`<h2>2. Оқу мақсаты</h2>
+     <label class="l" for="f-obj">Оқу мақсатын жазыңыз</label><textarea id="f-obj">${esc(S.obj)}</textarea>
+     <div class="note">Мақсатты етістікпен аяқтаңыз: …атау, …түсіндіру, …картадан көрсету, …салыстыру, …ұсыну, …бағалау</div>
+     <div class="pre" style="margin-top:10px">${P.map((x,i)=>`<button type="button" data-pre="${i}">${x.t}</button>`).join('')}</div>
+     <div class="det" id="det">${d?`Анықталған етістік: <b>«${esc(d.w)}»</b> → ${L[d.k].n} деңгейі${S.ml!=null&&S.ml!==d.k?` · қолмен өзгертілді: ${L[S.ml].n}`:''}`:'Етістік табылмады. Деңгейді төменнен қолмен таңдаңыз.'}</div>
+     <div class="row2"><div><span class="sub" style="margin-top:0">Деңгейді түзету</span><div class="chips" id="f-l">${L.map((l,k)=>chip('l',k,l.n,lv===k,l.c)).join('')}</div></div>
+      <div><span class="sub" style="margin-top:0">Ойлау баспалдағы</span><div class="ladder">${L.map((l,k)=>`<div><span style="width:${(k+1)*14}%;background:${k<=lv?l.c:'var(--line)'}"></span>${k===lv?`<b>${l.n}</b>`:l.n}</div>`).join('')}</div></div></div>
+     <span class="sub">Бағалау критерийі (автоматты)</span><div class="task">Білім алушы «${esc(t)}» тақырыбы бойынша ${L[lv].cr}.</div>
+     <span class="sub">Мақсатты басқа деңгейде жазу</span>
+     <div class="up">${L.map((l,k)=>k===lv?'':`<button type="button" data-up="${k}"><i style="background:${l.c}"></i><span><b>${l.n}:</b> «${esc(t)}» тақырыбы бойынша ${l.ob}</span></button>`).join('')}</div>`;
+  }else if(S.step===2){
+    const auto=new Set(dcons(S.obj));
+    h=`<h2>3. Тарихи концептілер</h2><p class="note" style="font-size:15px">Мақсаттағы сөздерден анықталғандары белгіленді. Басып қосыңыз немесе алып тастаңыз.</p>
+     <div class="ctog">${C.map(c=>`<button type="button" data-c="${c.id}" aria-pressed="${cs.has(c.id)}" style="--c:${c.c}"><b>${c.n}</b><span>${c.d}</span><br>${auto.has(c.id)?'<em>Мақсаттан анықталды</em>':''}</button>`).join('')}</div>
+     ${cs.size?`<span class="sub">Сабақтағы кілттік сұрақтар</span><ul class="qs">${[...cs].flatMap(c=>CN[c].q.slice(0,2)).map(q=>`<li>${q}</li>`).join('')}</ul>`:''}`;
+  }else if(S.step===3){
+    h=`<h2>4. Әдіс-тәсілдер</h2><p class="note" style="font-size:15px">Әр кезеңге деңгей мен концептіге сай әдіс таңдалды. Басқа нұсқаны басып ауыстырыңыз.</p>
+     ${p.st.map(s=>`<div class="mstage" style="--c:${L[s.lk].c}"><h3>${s.n} · ${s.m.n}</h3><div class="meta">${s.time} · ${s.m.f} жұмыс · ${s.note}</div><div class="task">${esc(s.m.task(t))}</div>${pc(s.m)}
+       <div class="alts" data-stg="${s.i}">${p.lists[s.i].slice(0,6).map(m=>`<button type="button" data-m="${m.id}" aria-pressed="${m.id===s.m.id}">${m.n}</button>`).join('')}</div></div>`).join('')}
+     <div class="mstage" style="--c:var(--teal2)"><h3>Рефлексия</h3><div class="alts" data-refl="1">${R.map((x,i)=>`<button type="button" data-r="${i}" aria-pressed="${p.r===x}">${x.split(' — ')[0]}</button>`).join('')}</div><div class="task">${p.r}</div></div>
+     <button type="button" class="b l" id="shuf">Автоматты басқа нұсқа</button>`;
+  }else{
+    const tabs=['Сабақ жоспары','ҚМЖ кестесі','Рубрика','Саралау','Жұмыс парағы','Сапа талдауы'];let body='';
+    if(S.tab===0){
+      body=`<dl class="kv"><dt>Оқу мақсаты</dt><dd>${esc(S.obj||'—')}</dd><dt>Бағалау критерийі</dt><dd>Білім алушы «${esc(t)}» тақырыбы бойынша ${L[lv].cr}.</dd><dt>Сынып · ұзақтығы</dt><dd>${esc(S.cls)}-сынып · ${S.dur} мин</dd><dt>Кілттік сұрақтар</dt><dd><ul class="qs">${L[lv].q.slice(0,2).concat([...cs].flatMap(c=>CN[c].q.slice(0,1))).map(q=>`<li>${q}</li>`).join('')}</ul></dd></dl>
+      ${p.st.map((s,i)=>`<div class="stage"><div class="n" style="background:${L[s.lk].c}">${i+1}</div><div><h4>${s.n} · ${s.m.n}</h4><div class="m">${s.time} · ${s.m.f} жұмыс · ${s.note}</div><div class="task">${esc(s.m.task(t))}</div><b style="font-size:14px">Дескриптор</b><ul>${s.m.ds.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('')}
+      <div class="stage" style="border:0"><div class="n" style="background:var(--teal2)">${p.st.length+1}</div><div><h4>Рефлексия</h4><div class="m">${p.mins[4]} мин</div>${p.r}</div></div>`;
+    }else if(S.tab===1)body=`<div class="scroll">${qmj(p,t,true)}</div>`;
+    else if(S.tab===2)body=`<p class="note" style="font-size:15px">Әр дескриптор — 1 балл.</p><div class="scroll">${rubric(p,true)}</div>`;
+    else if(S.tab===4)body=`<p class="note" style="font-size:15px">Оқушыға таратуға арналған парақ. «Жұмыс парағын көшіру» батырмасын басып, Word-қа қойыңыз да, басып шығарыңыз.</p><div class="paper">${wsHTML(p)}</div>`;
+    else if(S.tab===5){const au=audit(p),col=au.score>=85?'#2f8f86':au.score>=60?'#d99a1e':'#c2412b',C2=2*Math.PI*62;
+      body=`<div class="aud"><div class="gauge"><svg viewBox="0 0 160 160" role="img" aria-label="Сапа индексі ${au.score} / 100"><circle cx="80" cy="80" r="62" fill="none" stroke="var(--line)" stroke-width="14"/><circle cx="80" cy="80" r="62" fill="none" stroke="${col}" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C2*au.score/100} ${C2}" transform="rotate(-90 80 80)"/><text x="80" y="88" text-anchor="middle" font-family="Unbounded, sans-serif" font-size="34" font-weight="700" fill="var(--ink)">${au.score}</text><text x="80" y="110" text-anchor="middle" font-size="12" fill="var(--mut)">/ 100</text></svg><b style="color:${col}">${au.score>=85?'Сабақ жақсы құрылған':au.score>=60?'Жақсартуға болады':'Қайта қарау керек'}</b></div>
+       <div>${au.items.map(x=>`<div class="ai"><span class="ic" style="background:${x.ok?'#2f8f86':'#c2412b'}">${x.ok?'✓':'!'}</span><div><b>${x.title}</b><span>${esc(x.tip)}</span>${!x.ok&&x.fix?`<div style="margin-top:6px"><button type="button" class="b l sm" data-fix="${x.fix}">${{goal:'Мақсатты түзету',hots:'Жоғары деңгейлі әдіс қосу',cons:'Концепт таңдау',methods:'Әдістерді өзгерту'}[x.fix]}</button></div>`:''}</div><span class="pt">${x.ok?x.w:0}/${x.w}</span></div>`).join('')}</div></div>`}
+    else{const A=p.sa;body=`<div class="abc">
+      <div class="card" style="--c:${L[p.al].c}"><h3>A деңгей · қолдау</h3><div class="meta">${L[p.al].n}${A?' · '+A.n:''}</div>${A?`<div class="task">${esc(A.task(t))}</div>`:''}<span class="sub">Тірек сөйлемдер</span><ul class="qs">${L[lv].ss.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+      ${p.st[1]?`<div class="card" style="--c:${L[lv].c}"><h3>B деңгей · негізгі</h3><div class="meta">${L[lv].n} · ${p.st[1].m.n}</div><div class="task">${esc(p.st[1].m.task(t))}</div></div>`:''}
+      ${p.st[2]?`<div class="card" style="--c:${L[p.hl].c}"><h3>C деңгей · күрделі</h3><div class="meta">${L[p.hl].n} · ${p.st[2].m.n}</div><div class="task">${esc(p.st[2].m.task(t))}</div></div>`:''}
+      <div class="card" style="--c:var(--teal2)"><h3>Ерекше білім беру қажеттілігі бар оқушыларға</h3><ul class="qs">${SEN.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`}
+    h=`<h2>5. ${esc(t)}</h2><div class="tabs" role="tablist">${tabs.map((x,i)=>`<button type="button" role="tab" data-tab="${i}" aria-selected="${S.tab===i}">${x}</button>`).join('')}</div>${body}
+     <div class="acts"><button type="button" class="b t" id="copy">${S.tab===4?'Жұмыс парағын көшіру':'Word-қа көшіру'}</button><button type="button" class="b g" id="pres2">Сыныпқа көрсету</button><button type="button" class="b l" id="saveL">Сақтау</button><span class="toast" id="toast" aria-live="polite"></span></div>`;
+  }
+  h+=`<div class="snav"><button type="button" class="b l" id="sPrev" ${S.step===0?'disabled':''}>‹ Артқа</button>${S.step<4?`<button type="button" class="b t" id="sNext">Келесі: ${STEPS[S.step+1]} ›</button>`:''}</div>`;
+  $('#spanel').innerHTML=h;
+  renderPass(p);
+}
+function renderPass(p){
+  const t=T(),n=[0,1,2].filter(done).length+(S.step>=3?1:0)+(S.step>=4?1:0);
+  $('#pass').innerHTML=`<h3>Сабақ паспорты</h3><div class="prog"><i style="width:${n*20}%"></i></div>
+   <dl><div><dt>Тақырып</dt><dd>${esc(t)}</dd></div><div><dt>Сынып · ұзақтығы</dt><dd>${esc(S.cls)}-сынып · ${S.dur} мин</dd></div>
+   <div><dt>Блум деңгейі</dt><dd><span class="tag lv" style="background:${L[p.lv].c}">${L[p.lv].n}</span></dd></div>
+   <div><dt>Концептілер</dt><dd>${p.cs.size?[...p.cs].map(c=>`<span class="tag">${CN[c].n}</span>`).join(''):'—'}</dd></div>
+   <div><dt>Әдістер</dt><dd><ol>${p.st.map(s=>`<li>${s.m.n}</li>`).join('')}</ol></dd></div>
+   <div><dt>Сапа индексі</dt><dd><button type="button" id="toAud" class="b o sm" style="margin-top:4px">${audit(p).score} / 100 · талдауды ашу</button></dd></div></dl>
+   ${radar(p.cs,p.st.map(s=>s.m))}
+   ${S.step<4?`<button type="button" class="b g" id="toEnd" style="width:100%;margin-top:12px">Дайын сабақты көру</button>`:''}`;
+}
+function radar(cs,ms){
+  const cnt=C.map(c=>(cs.has(c.id)?2:0)+ms.filter(m=>m.cn.includes(c.id)).length),mx=Math.max(3,...cnt);
+  const pt=(i,v)=>{const a=-Math.PI/2+i*Math.PI/3;return [Math.cos(a)*v,Math.sin(a)*v]};
+  const ring=f=>C.map((c,i)=>pt(i,70*f).join(',')).join(' ');
+  return `<svg viewBox="-130 -100 260 200" role="img" aria-label="Концептілер профилі">${[.33,.66,1].map(f=>`<polygon points="${ring(f)}" fill="none" stroke="#ffffff40"/>`).join('')}
+   <polygon points="${cnt.map((v,i)=>pt(i,10+60*v/mx).join(',')).join(' ')}" fill="#e8b43066" stroke="#e8b430" stroke-width="2"/>
+   ${C.map((c,i)=>{const [x,y]=pt(i,84);return `<text x="${x}" y="${y+4}" text-anchor="${Math.abs(x)<5?'middle':x>0?'start':'end'}" font-size="10.5" fill="#fff" font-weight="${cs.has(c.id)?700:400}">${c.n.split(' ')[0]}</text>`}).join('')}</svg>`;
+}
+const td=c=>`<td style="border:1px solid #999;padding:6px;vertical-align:top">${esc(c)}</td>`,th=c=>`<th style="border:1px solid #999;padding:6px">${c}</th>`;
+function qmj(p,t,stack){
+  const rows=[
+   ['Сабақтың басы · Ұйымдастыру',p.mins[0]+' мин','Сәлемдесу, тақырып пен оқу мақсатын жариялау, бағалау критерийімен таныстыру.','Мақсатты түсінеді, сабаққа дайындалады.','—','Слайд'],
+   ...p.st.map((s,i)=>[`${i===0?'Сабақтың басы':'Сабақтың ортасы'} · ${s.n}`,s.time,`«${s.m.n}» әдісін түсіндіріп, нұсқау береді, ${s.m.f.toLowerCase()} жұмысты ұйымдастырады, бағыттайды.`,s.m.task(t),FA[Math.min(i,2)],s.m.r]),
+   ['Сабақтың соңы · Рефлексия',p.mins[4]+' мин','Кері байланыс ұйымдастырады, сабақты қорытындылайды, үй тапсырмасын береді.',p.r,FA[3],'Стикерлер, кері байланыс парағы']];
+  return `<table class="${stack?'stack':''}"><thead><tr>${['Кезең','Уақыт','Педагогтің әрекеті','Оқушының әрекеті','Бағалау','Ресурстар'].map(th).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(td).join('')}</tr>`).join('')}</tbody></table>`;
+}
+function rubric(p,stack){
+  const rows=p.st.flatMap(s=>s.m.ds.map((d,i)=>[i?'':s.m.n,d,'1']));
+  return `<table class="${stack?'stack':''}"><thead><tr>${['Тапсырма','Дескриптор','Балл'].map(th).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(td).join('')}</tr>`).join('')}<tr>${td('')}${td('Барлығы')}${td(String(rows.length))}</tr></tbody></table>`;
+}
+function text(){
+  const p=plan(),t=T();
+  return [`Тақырып: ${t}`,`Сынып: ${S.cls} · ${S.dur} мин`,`Оқу мақсаты: ${S.obj}`,`Бағалау критерийі: Білім алушы «${t}» тақырыбы бойынша ${L[p.lv].cr}.`,`Блум деңгейі: ${L[p.lv].n}`,`Тарихи концептілер: ${[...p.cs].map(c=>CN[c].n).join(', ')||'—'}`,'',
+   ...p.st.flatMap((s,i)=>[`${i+1}. ${s.n} (${s.time}) — ${s.m.n}, ${s.m.f} жұмыс`,`Тапсырма: ${s.m.task(t)}`,'Дескриптор:',...s.m.ds.map(x=>` – ${x}`),'']),`Рефлексия: ${p.r}`].join('\n');
+}
+function html(){
+  const p=plan(),t=T();
+  return `<h2>${esc(t)}</h2><p><b>Сынып:</b> ${esc(S.cls)} · ${S.dur} мин<br><b>Оқу мақсаты:</b> ${esc(S.obj)}<br><b>Бағалау критерийі:</b> Білім алушы «${esc(t)}» тақырыбы бойынша ${L[p.lv].cr}.<br><b>Блум деңгейі:</b> ${L[p.lv].n}<br><b>Тарихи концептілер:</b> ${[...p.cs].map(c=>CN[c].n).join(', ')||'—'}</p><h3>Сабақ барысы</h3>${qmj(p,t,false)}<h3>Бағалау рубрикасы</h3>${rubric(p,false)}`;
+}
+function audit(p){
+  const d=detect(S.obj),items=[],add=(ok,w,title,tip,fix)=>items.push({ok:!!ok,w,title,tip,fix});
+  add(d,15,'Оқу мақсатында өлшенетін етістік бар',d?`«${d.w}» → ${L[d.k].n} деңгейі`:'Мақсатты Блум етістігімен аяқтаңыз: талдау, салыстыру, бағалау…','goal');
+  const s2=p.st.find(s=>s.i===1);
+  add(s2&&s2.m.lv.includes(p.lv),15,'Негізгі тапсырма оқу мақсатының деңгейіне сай',s2?`${s2.m.n}: ${s2.m.lv.map(k=>L[k].n).join(', ')}`:'Негізгі кезеңге әдіс таңдалмаған','methods');
+  add(p.st.some(s=>s.lk>=3),15,'Жоғары деңгейлі ойлау қамтылған','Талдау, жинақтау немесе бағалау деңгейіндегі кемінде бір тапсырма болуы керек','hots');
+  const lks=p.st.map(s=>s.lk);
+  add(lks.every((x,i)=>!i||x>=lks[i-1]),10,'Тапсырмалар біртіндеп күрделенеді',lks.map(k=>L[k].n).join(' → '),'methods');
+  const cov=[...p.cs].filter(c=>p.st.some(s=>s.m.cn.includes(c)));
+  add(cov.length,15,'Тарихи концепт әдістер арқылы ашылады',p.cs.size?`${cov.length} / ${p.cs.size} концепт әдістерде қамтылған`:'Кемінде бір тарихи концепт таңдаңыз',p.cs.size?'methods':'cons');
+  const forms=new Set(p.st.map(s=>s.m.f));
+  add(forms.size>=2,10,'Жұмыс түрлері алуан түрлі',[...forms].join(', ')+' жұмыс','methods');
+  const over=p.st.filter(s=>s.m.t>s.min+3);
+  add(!over.length,10,'Уақыт жеткілікті',over.length?over.map(s=>`«${s.m.n}» ${s.m.t} мин қажет етеді, бөлінгені ${s.min} мин`).join('; '):`${S.dur} минут кезеңдерге бөлінді`,'methods');
+  add(p.st.length===3,10,'Саралау мен рефлексия қарастырылған',`A/B/C деңгейлі тапсырмалар · ${p.r.split(' — ')[0]}`,'methods');
+  return {items,score:items.reduce((a,x)=>a+(x.ok?x.w:0),0)};
+}
+const eraOf=()=>E.find(e=>e.t===S.topic.trim());
+function wsHTML(p){
+  const t=T(),e=eraOf(),line='<p style="margin:4px 0;color:#999">______________________________________________________________</p>';
+  const tb=(rows)=>`<table style="border-collapse:collapse;width:100%;margin:6px 0 14px"><tr><th style="border:1px solid #999;padding:5px;text-align:left">Дескриптор</th><th style="border:1px solid #999;padding:5px;width:90px">Орындадым</th></tr>${rows.map(d=>`<tr><td style="border:1px solid #999;padding:5px">${d}</td><td style="border:1px solid #999;padding:5px;text-align:center">☐</td></tr>`).join('')}</table>`;
+  return `<h2 style="font-family:Unbounded,Arial,sans-serif;font-size:22px;margin:0 0 4px">Жұмыс парағы: ${esc(t)}</h2>
+   <p style="margin:0 0 12px">Аты-жөні: ____________________ &nbsp; Сынып: ${esc(S.cls)} ____ &nbsp; Күні: __________</p>
+   <p style="margin:0 0 4px"><b>Оқу мақсаты:</b> ${esc(S.obj)}</p><p style="margin:0 0 14px"><b>Бағалау критерийі:</b> ${L[p.lv].cr}.</p>
+   ${e?`<div style="border:1px solid #bbb;border-radius:6px;padding:10px 14px;margin-bottom:14px"><b>Анықтамалық материал · ${e.n} (${e.y})</b><ul style="margin:6px 0 0">${e.ev.map(x=>`<li>${x}</li>`).join('')}</ul>${e.p.length?`<p style="margin:6px 0 0"><b>Тұлғалар:</b> ${e.p.join(', ')}</p>`:''}</div>`:''}
+   ${p.st.map((s,i)=>`<h3 style="font-size:17px;margin:16px 0 4px">${i+1}-тапсырма · ${s.m.n} <span style="font-weight:400;color:#555">(${L[s.lk].n}, ${s.m.f.toLowerCase()} жұмыс)</span></h3><p style="margin:0 0 6px">${esc(s.m.task(t))}</p>${line.repeat(4)}${tb(s.m.ds)}`).join('')}
+   <h3 style="font-size:17px;margin:16px 0 4px">Тірек сөйлемдер</h3><p style="margin:0 0 10px">${L[p.lv].ss.join(' · ')}</p>
+   <h3 style="font-size:17px;margin:16px 0 4px">Рефлексия</h3><p style="margin:0">Бүгін мен … білдім.</p>${line}<p style="margin:0">Маған қиын болғаны …</p>${line}<p style="margin:0">Мен … туралы көбірек білгім келеді.</p>${line}`;
+}
+function wsText(){
+  const p=plan(),t=T(),e=eraOf();
+  return [`Жұмыс парағы: ${t}`,`Аты-жөні: ________  Сынып: ${S.cls}  Күні: ______`,`Оқу мақсаты: ${S.obj}`,`Бағалау критерийі: ${L[p.lv].cr}.`,...(e?['',`Анықтамалық материал: ${e.ev.join('; ')}`]:[]),'',
+   ...p.st.flatMap((s,i)=>[`${i+1}-тапсырма · ${s.m.n}`,s.m.task(t),'____________________','Дескриптор (☐ орындадым):',...s.m.ds.map(x=>`☐ ${x}`),'']),'Рефлексия: Бүгін мен … білдім. Маған қиын болғаны … Мен … туралы көбірек білгім келеді.'].join('\n');
+}
+async function copyRich(){
+  const w=S.tab===4,tx=w?wsText():text(),h=w?wsHTML(plan()):html();
+  try{if(window.ClipboardItem&&navigator.clipboard.write){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([tx],{type:'text/plain'})})]);return true}}catch(e){}
+  try{await navigator.clipboard.writeText(tx);return true}catch(e){return false}
+}
+function saveLesson(){const d=new Date();LIB.unshift({topic:T(),obj:S.obj,ml:S.ml,cons:S.cons,seed:S.seed,pick:S.pick,refl:S.refl,cls:S.cls,dur:S.dur,lv:lvl(),when:d.toLocaleDateString('kk-KZ')+' '+d.toLocaleTimeString('kk-KZ',{hour:'2-digit',minute:'2-digit'})});LIB=LIB.slice(0,40);saveLib()}
+function loadLesson(x){Object.assign(S,{topic:x.topic,obj:x.obj,ml:x.ml,cons:x.cons,seed:x.seed||0,pick:x.pick||[null,null,null],refl:x.refl??null,cls:x.cls||S.cls,dur:x.dur||S.dur,step:4,tab:0});save();go('build')}
+const B=$('#v-build');
+B.addEventListener('click',async e=>{
+  const el=e.target.closest('button');if(!el)return;const d=el.dataset;
+  if(d.st!=null){S.step=+d.st}
+  else if(el.id==='sNext')S.step=Math.min(4,S.step+1);
+  else if(el.id==='sPrev')S.step=Math.max(0,S.step-1);
+  else if(el.id==='toEnd')S.step=4;
+  else if(d.era!=null){const x=E[+d.era];S.topic=x.t;S.obj=x.o;S.ml=null;S.cons=[...new Set([...dcons(x.o),...x.cn])];resetPlan();S.step=1}
+  else if(d.pre!=null){const x=P[+d.pre];S.topic=x.t;S.obj=x.o;S.ml=null;S.cons=null;resetPlan()}
+  else if(d.k==='l'){S.ml=+d.v;resetPlan()}
+  else if(d.up!=null){S.obj=`«${T()}» тақырыбы бойынша ${L[+d.up].ob}`;S.ml=null;S.cons=null;resetPlan()}
+  else if(d.c){const s=cons();s.has(d.c)?s.delete(d.c):s.add(d.c);S.cons=[...s];S.pick=[null,null,null]}
+  else if(d.m){const i=+el.parentElement.dataset.stg;S.pick[i]=d.m}
+  else if(d.r!=null)S.refl=+d.r;
+  else if(el.id==='shuf'){S.seed++;S.pick=[null,null,null];S.refl=null}
+  else if(d.tab!=null)S.tab=+d.tab;
+  else if(el.id==='toAud'){S.step=4;S.tab=5}
+  else if(d.fix){const f=d.fix;if(f==='goal')S.step=1;else if(f==='cons')S.step=2;else if(f==='hots'){const lv=lvl(),k=Math.max(3,Math.min(lv+1,5)),m=M.find(x=>x.lv.includes(k)&&!plan().st.some(s=>s.m.id===x.id));if(m)S.pick[2]=m.id}else S.step=3}
+  else if(el.id==='pres2'){openPres();return}
+  else if(el.id==='saveL'){saveLesson();$('#toast').textContent='«Менің сабақтарым» бөліміне сақталды';return}
+  else if(el.id==='copy'){const ok=await copyRich();$('#toast').textContent=ok?'Көшірілді — Word-қа қойыңыз, кесте сақталады':'Көшіру мүмкін болмады';return}
+  else return;
+  save();renderBuild();
+  if(d.st!=null||el.id==='sNext'||el.id==='sPrev'||el.id==='toEnd'||d.era!=null)$('#v-build').scrollIntoView({block:'start'});
+});
+B.addEventListener('input',e=>{
+  if(e.target.id==='f-topic'){S.topic=e.target.value;save();renderPass(plan());$('#steps button')?.classList.toggle('done',done(0))}
+  if(e.target.id==='f-obj'){S.obj=e.target.value;S.ml=null;S.cons=null;resetPlan();save();const pos=e.target.selectionStart;renderBuild();const ta=$('#f-obj');ta.focus();ta.setSelectionRange(pos,pos)}
+});
+B.addEventListener('change',e=>{if(e.target.id==='f-cls'){S.cls=e.target.value;save();renderPass(plan())}if(e.target.id==='f-dur'){S.dur=+e.target.value;save();renderPass(plan())}});
+
+/* ---------- reference ---------- */
+function renderBloom(){
+  $('#pyr').innerHTML=L.map((l,k)=>({l,k})).reverse().map(({l,k})=>`<button type="button" data-l="${k}" aria-pressed="${S.bl===k}" style="background:${l.c};width:${40+k*12}%"><span>${l.n}</span><small>${k+1}-деңгей</small></button>`).join('');
+  const l=L[S.bl],ms=M.filter(m=>m.lv.includes(S.bl)),ex=ms[0];
+  $('#bpanel').innerHTML=`<h3 style="color:${l.c}">${l.n}</h3><p>${l.d}</p>
+   <span class="sub">Етістіктер</span><div>${l.v.map(v=>`<span class="tag">${v}</span>`).join('')}</div>
+   <span class="sub">Сұрақ үлгілері</span><ul class="qs">${l.q.map(q=>`<li>${q}</li>`).join('')}</ul>
+   <span class="sub">Оқушыға тірек сөйлемдер</span><ul class="qs">${l.ss.map(q=>`<li>${q}</li>`).join('')}</ul>
+   <span class="sub">Бағалау критерийі</span><p style="margin:0">Білім алушы ${l.cr}.</p>
+   <span class="sub">Сай әдістер (${ms.length})</span><div>${ms.map(m=>`<span class="tag">${m.n}</span>`).join('')}</div>
+   <span class="sub">Тапсырма үлгісі · ${ex.n}</span><div class="ex">${esc(ex.task(T()))}</div>
+   <div class="btns"><button type="button" class="b t" id="bUse">Осы деңгейде сабақ құру</button></div>`;
+}
+$('#v-ref').addEventListener('click',e=>{
+  const b=e.target.closest('#pyr button');if(b){S.bl=+b.dataset.l;renderBloom();save();return}
+  if(e.target.id==='bUse'){S.obj=`«${T()}» тақырыбы бойынша ${L[S.bl].ob}`;S.ml=null;S.cons=null;resetPlan();S.step=1;save();go('build')}
+  if(e.target.id==='eraUse'){const x=E[S.era];S.topic=x.t;S.obj=x.o;S.ml=null;S.cons=[...new Set([...dcons(x.o),...x.cn])];resetPlan();S.step=1;save();go('build')}
+});
+$('#cons').innerHTML=C.map(c=>{const ms=M.filter(m=>m.cn.includes(c.id));return `<div class="card con" style="--c:${c.c}"><h3>${c.n}</h3><p>${c.d}</p><span class="sub" style="margin-top:4px">Кілттік сұрақтар</span><ul class="k">${c.q.map(q=>`<li>${q}</li>`).join('')}</ul><span class="sub">Әдістер</span><div>${ms.map(m=>`<span class="tag">${m.n}</span>`).join('')}</div></div>`}).join('');
+let eraRot=S.era,Rad=340;
+function renderEras(){
+  const st=$('#stage3');if(!st.clientWidth)return;
+  const n=E.length,cw=Math.max(170,Math.min(230,st.clientWidth*.26));
+  st.style.setProperty('--w',cw+'px');Rad=Math.round(cw/2/Math.tan(Math.PI/n))+24;
+  $('#ring').innerHTML=E.map((e,i)=>`<button type="button" class="era" data-i="${i}" style="--c:${e.c};transform:rotateY(${i*360/n}deg) translateZ(${Rad}px)"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="${ICON[i]}" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg><div><div class="yr">${e.y}</div><h3>${e.n}</h3></div></button>`).join('');
+  $('#edots').innerHTML=E.map(()=>'<i></i>').join('');
+  spinEra();
+}
+function spinEra(){
+  const n=E.length,a=((eraRot%n)+n)%n;S.era=a;
+  $('#ring').style.transform=`translateZ(${-Rad}px) rotateY(${-eraRot*360/n}deg)`;
+  $$('.era').forEach((el,i)=>{el.classList.toggle('on',i===a);const d=Math.min(Math.abs(i-a),n-Math.abs(i-a));el.style.opacity=d===0?1:d===1?.75:d===2?.45:.18});
+  $$('#edots i').forEach((el,i)=>el.classList.toggle('on',i===a));
+  const e=E[a];
+  $('#eraInfo').innerHTML=`<div><div style="color:var(--gold);font-weight:600">${e.y}</div><h3>${e.n}</h3><p>${e.x}</p><span class="sub">Негізгі оқиғалар</span><ul class="tl">${e.ev.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+   <div>${e.p.length?`<span class="sub" style="margin-top:0">Тұлғалар</span><div>${e.p.map(x=>`<span class="tag">${x}</span>`).join('')}</div>`:''}
+   <span class="sub">Ұсынылатын концептілер</span><div>${e.cn.map(c=>`<span class="tag">${CN[c].n}</span>`).join('')}</div>
+   <span class="sub">Дайын оқу мақсаты</span><div class="ex">${e.o}</div>
+   <div class="btns"><button type="button" class="b g" id="eraUse">Осы дәуірден сабақ құру</button></div></div>`;
+  save();
+}
+$('#eprev').addEventListener('click',()=>{eraRot--;spinEra()});
+$('#enext').addEventListener('click',()=>{eraRot++;spinEra()});
+$('#ring').addEventListener('click',e=>{const b=e.target.closest('.era');if(!b)return;const n=E.length,i=+b.dataset.i,a=((eraRot%n)+n)%n;let d=i-a;if(d>n/2)d-=n;if(d<-n/2)d+=n;eraRot+=d;spinEra()});
+$('#stage3').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){eraRot--;spinEra()}if(e.key==='ArrowRight'){eraRot++;spinEra()}});
+{let sx=null;const st=$('#stage3');st.addEventListener('pointerdown',e=>{sx=e.clientX});st.addEventListener('pointerup',e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40){eraRot+=dx<0?1:-1;spinEra()}})}
+new ResizeObserver(()=>{if(cur==='eras')renderEras()}).observe($('#stage3'));
+
+/* ---------- library ---------- */
+const FF=['Жеке','Жұп','Топ'];
+function renderLib(){
+  const f=S.fl,q=S.q.trim().toLowerCase(),t=T(),tasks=S.libt==='tasks';
+  const ok=(m,skip)=>(skip==='l'||f.l<0||m.lv.includes(f.l))&&(skip==='c'||!f.c||m.cn.includes(f.c))&&(skip==='f'||!f.f||m.f===f.f)&&(!q||[m.n,m.d,m.f,...m.s,...m.lv.map(k=>L[k].n),...m.cn.map(c=>CN[c].n)].join(' ').toLowerCase().includes(q));
+  const cnt=(k,test)=>M.filter(m=>ok(m,k)&&test(m)).length;
+  const row=(k,v,label,on,c,n)=>`<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${on}" style="--c:${c}" ${n||on?'':'disabled'}><i></i>${label}<em>${n}</em></button>`;
+  $('#fl-l').innerHTML=row('l',-1,'Барлық деңгей',f.l===-1,'var(--line)',cnt('l',()=>1))+L.map((l,k)=>row('l',k,l.n,f.l===k,l.c,cnt('l',m=>m.lv.includes(k)))).join('');
+  $('#fl-c').innerHTML=row('c','','Барлық концепт',f.c==='','var(--line)',cnt('c',()=>1))+C.map(c=>row('c',c.id,c.n,f.c===c.id,c.c,cnt('c',m=>m.cn.includes(c.id)))).join('');
+  $('#fl-f').innerHTML=['',...FF].map(x=>`<button type="button" data-k="f" data-v="${x}" aria-pressed="${f.f===x}">${x||'Барлығы'}</button>`).join('');
+  const act=[f.l>=0&&['l',L[f.l].n],f.c&&['c',CN[f.c].n],f.f&&['f',f.f],q&&['q',`«${esc(S.q.trim())}»`]].filter(Boolean);
+  $('#atags').innerHTML=act.map(([k,n])=>`<button type="button" data-clr="${k}" aria-label="${n} сүзгісін алу">${n} ×</button>`).join('');
+  $('#fcnt').textContent=act.length?` · ${act.length}`:'';
+  $('#tbox').style.display=tasks?'':'none';
+  const r=M.filter(m=>ok(m));
+  $('#fl-n').textContent=`${r.length} ${tasks?'тапсырма':'әдіс'}`;
+  const add=m=>`<button type="button" class="b g sm" data-add="${m.id}">Сабаққа қосу</button>`;
+  const card=m=>tasks?`<div class="card"><div class="meta">${m.n} · ${m.f} · ${m.t} мин</div><p style="color:var(--ink);font-size:16px">${esc(m.task(t))}</p><details><summary>Дескрипторлар</summary><ol>${m.ds.map(d=>`<li>${d}</li>`).join('')}</ol></details><div class="acts" style="margin-top:8px">${add(m)}</div></div>`
+   :`<div class="flip" data-id="${m.id}" tabindex="0" role="button" aria-label="${m.n}: аудару"><div class="fi">
+    <div class="card"><h3>${m.n}</h3><div class="meta">${m.f} жұмыс · ${m.t} мин</div><p>${m.d}</p><div>${lvTags(m)}${cnTags(m)}</div><div class="turn"><span>Аудару ›</span>${add(m)}</div></div>
+    <div class="card bk"><h3>${m.n}</h3><ol style="padding-left:20px;margin:4px 0 10px;font-size:15px">${m.s.map(x=>`<li>${x}</li>`).join('')}</ol><p>${esc(m.task(t))}</p>${pc(m)}<div class="meta" style="color:#cdebe7">Ресурстар: ${m.r}</div><div class="turn"><span>‹ Артқа</span>${add(m)}</div></div>
+  </div></div>`;
+  const groups=L.map((l,k)=>({l,k,ms:r.filter(m=>(f.l>=0?f.l:m.lv[0])===k)})).filter(g=>g.ms.length);
+  $('#lib-out').innerHTML=r.length?groups.map(g=>`<section class="lgrp"><h3 style="--c:${g.l.c}"><i></i>${g.l.n} <small>· ${g.ms.length}</small></h3><div class="grid">${g.ms.map(card).join('')}</div></section>`).join('')
+   :'<div class="empty"><b style="display:block;font-size:18px;color:var(--ink);margin-bottom:6px">Сәйкес нәтиже жоқ</b>Сүзгінің бірін алып тастап көріңіз.</div>';
+}
+$('#v-lib').addEventListener('click',e=>{
+  if(e.target.closest('[data-add]'))return;
+  const x=e.target.closest('[data-clr]');if(x){const k=x.dataset.clr;if(k==='q'){S.q='';$('#m-q').value=''}else S.fl[k]=k==='l'?-1:'';renderLib();save();return}
+  if(e.target.id==='freset'){S.fl={l:-1,c:'',f:''};S.q='';$('#m-q').value='';renderLib();save();return}
+  const c=e.target.closest('[data-k]');if(c){const k=c.dataset.k;S.fl[k]=k==='l'?+c.dataset.v:c.dataset.v;renderLib();save();return}
+  const f=e.target.closest('.flip');if(f)f.classList.toggle('on');
+});
+{const mq=matchMedia('(max-width:900px)'),fit=()=>{$('#fdet').open=!mq.matches};fit();mq.addEventListener('change',fit)}
+$('#v-lib').addEventListener('keydown',e=>{const f=e.target.classList?.contains('flip')&&e.target;if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();f.classList.toggle('on')}});
+$('#m-q').addEventListener('input',e=>{S.q=e.target.value;renderLib();save()});
+$('#t-topic').addEventListener('input',e=>{S.topic=e.target.value;renderLib();save()});
+
+/* ---------- my ---------- */
+const libRow=(x,i)=>`<div class="row"><div><b>${esc(x.topic)}</b><span>${esc(x.when)} · ${esc(x.cls||'')}-сынып · ${L[x.lv]?L[x.lv].n:''}</span></div><div style="display:flex;gap:6px"><button type="button" class="b t sm" data-load="${i}">Ашу</button><button type="button" class="b l sm" data-del="${i}" aria-label="Жою">Жою</button></div></div>`;
+function renderMy(){$('#lib').innerHTML=LIB.length?LIB.map(libRow).join(''):'<div class="empty"><b style="display:block;font-size:18px;color:var(--ink);margin-bottom:6px">Әзірге сақталған сабақ жоқ</b>Сабақ құрастырып, соңғы қадамда «Сақтау» батырмасын басыңыз.</div>'}
+document.addEventListener('click',e=>{
+  const l=e.target.closest('[data-load]'),d=e.target.closest('[data-del]');
+  if(l)loadLesson(LIB[+l.dataset.load]);
+  if(d){LIB.splice(+d.dataset.del,1);saveLib();renderMy();renderRecent()}
+});
+$('#newL').addEventListener('click',()=>{Object.assign(S,{topic:'',obj:'',ml:null,cons:null,step:0,tab:0});resetPlan();save();go('build')});
+
+/* ---------- tools ---------- */
+function renderTools(){const p=plan();$('#presInfo').innerHTML=`<b>${esc(T())}</b><br><span class="note">${p.st.length+2} слайд · ${p.st.map(s=>s.m.n).join(', ')}</span>`;$('#names').value=S.names;drawWheel();drawDaisy()}
+let pi=0,pSlides=[],tm={left:0,total:0,on:false,id:null};
+function slides(){
+  const p=plan(),t=T();
+  return [{k:'Сабақ тақырыбы',h:t,b:`<p class="big">${esc(S.obj)}</p><p class="big" style="color:#cdebe7">Бағалау критерийі: ${L[p.lv].cr}.</p>`,min:p.mins[0]},
+   ...p.st.map((s,i)=>({k:`${i+1}-кезең · ${s.n}`,h:s.m.n,b:`<p class="big">${esc(s.m.task(t))}</p><p style="font-size:20px;color:var(--gold);margin-bottom:4px">Дескриптор</p><ul style="font-size:20px;margin:0">${s.m.ds.map(x=>`<li>${x}</li>`).join('')}</ul>`,min:s.min})),
+   {k:'Рефлексия',h:'Кері байланыс',b:`<p class="big">${p.r}</p>`,min:p.mins[4]}];
+}
+const fmt=s=>{s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+function setTimer(min){clearInterval(tm.id);tm={left:min*60,total:min*60,on:false,id:null};drawT()}
+function drawT(){$('#pTime').textContent=fmt(tm.left);$('#pBar').style.width=(tm.total?100*(1-tm.left/tm.total):0)+'%';$('#pGo').textContent=tm.on?'Кідірту':'Бастау';$('#pTime').style.color=tm.left<=0&&tm.total?'var(--gold)':''}
+function showSlide(){const s=pSlides[pi];$('#pBody').innerHTML=`<div class="kick">${esc(s.k)} · ${pi+1}/${pSlides.length}</div><h2>${esc(s.h)}</h2>${s.b}`;setTimer(s.min)}
+function openPres(){pSlides=slides();pi=0;$('#pTopic').textContent=T();$('#pres').classList.add('on');showSlide();$('#pClose').focus()}
+function closePres(){$('#pres').classList.remove('on');clearInterval(tm.id);tm.on=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
+$('#presOpen').addEventListener('click',openPres);
+$('#pClose').addEventListener('click',closePres);
+$('#pPrev').addEventListener('click',()=>{if(pi>0){pi--;showSlide()}});
+$('#pNext').addEventListener('click',()=>{if(pi<pSlides.length-1){pi++;showSlide()}});
+$('#pGo').addEventListener('click',()=>{if(tm.on){clearInterval(tm.id);tm.on=false}else{tm.on=true;const end=Date.now()+tm.left*1000;tm.id=setInterval(()=>{tm.left=(end-Date.now())/1000;if(tm.left<=0){tm.left=0;clearInterval(tm.id);tm.on=false}drawT()},250)}drawT()});
+$('#pReset').addEventListener('click',()=>setTimer(pSlides[pi].min));
+$('#pFull').addEventListener('click',()=>{const el=$('#pres');(el.requestFullscreen?el.requestFullscreen():Promise.reject()).catch(()=>{$('#pFull').textContent='Толық экран қолжетімсіз'})});
+document.addEventListener('keydown',e=>{if(!$('#pres').classList.contains('on'))return;if(e.key==='Escape')closePres();if(e.key==='ArrowRight')$('#pNext').click();if(e.key==='ArrowLeft')$('#pPrev').click()});
+let wRot=0;
+const nm=()=>S.names.split('\n').map(x=>x.trim()).filter(Boolean);
+function drawWheel(){
+  const a=nm(),n=a.length,cols=['#0d5c63','#e8b430','#c2412b','#2f8f86','#d0632a','#5fa8a0','#8a4f9e','#d99a1e'];
+  if(!n){$('#wheel').innerHTML='<circle r="96" fill="var(--pan)"/><text text-anchor="middle" y="5" font-size="12" fill="var(--mut)">Тізім бос</text>';return}
+  const seg=2*Math.PI/n;
+  $('#wheel').innerHTML=a.map((x,i)=>{const a0=-Math.PI/2+i*seg-seg/2,a1=a0+seg,lg=seg>Math.PI?1:0,mid=a0+seg/2,ci=i%cols.length;
+    const p=n===1?`<circle r="96" fill="${cols[0]}"/>`:`<path d="M0 0 L${Math.cos(a0)*96} ${Math.sin(a0)*96} A96 96 0 ${lg} 1 ${Math.cos(a1)*96} ${Math.sin(a1)*96}Z" fill="${cols[ci]}" stroke="#fff" stroke-width="1"/>`;
+    return p+`<text transform="rotate(${mid*180/Math.PI}) translate(56 0)" text-anchor="middle" dominant-baseline="middle" font-size="${n>14?7:10}" font-weight="600" fill="${ci===1||ci===7?'#1d1a10':'#fff'}">${esc(x.slice(0,12))}</text>`}).join('')+'<circle r="14" fill="#fff" stroke="#0d5c63" stroke-width="3"/>';
+}
+$('#spin').addEventListener('click',()=>{
+  const a=nm();if(!a.length)return;const i=Math.floor(Math.random()*a.length),seg=360/a.length;
+  wRot+=360*5+((360-i*seg-(wRot%360))%360+360)%360;
+  $('#wheel').style.transform=`rotate(${wRot}deg)`;$('#pick').textContent='…';
+  setTimeout(()=>{$('#pick').textContent=a[i];if($('#norep').checked){a.splice(i,1);S.names=a.join('\n');$('#names').value=S.names;save();setTimeout(()=>{wRot=0;$('#wheel').style.transition='none';$('#wheel').style.transform='rotate(0deg)';drawWheel();requestAnimationFrame(()=>$('#wheel').style.transition='')},1200)}},reduce?50:4100);
+});
+$('#names').addEventListener('input',e=>{S.names=e.target.value;drawWheel();save()});
+function drawDaisy(){
+  $('#daisy').innerHTML=DQ.map((d,i)=>{const deg=i*60-90;return `<g data-i="${i}" class="${S.dq===i?'on':''}" transform="rotate(${deg})" tabindex="0" role="button" aria-label="${d.n} сұрақ"><ellipse cx="62" cy="0" rx="44" ry="22" fill="${d.c}"/><text transform="translate(66 0) rotate(${-deg})" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="700" fill="#fff">${d.n}</text></g>`}).join('')+'<circle r="24" fill="#f4c94e"/><text text-anchor="middle" y="4" font-size="10" font-weight="700" fill="#1d1a10">Блум</text>';
+  $('#dq').innerHTML=S.dq<0?'<span class="note">Жапырақты таңдаңыз.</span>':`<b style="color:${DQ[S.dq].c}">${DQ[S.dq].n} сұрақ</b><br>${esc(DQ[S.dq].q(T()))}`;
+}
+$('#daisy').addEventListener('click',e=>{const g=e.target.closest('g');if(!g)return;S.dq=+g.dataset.i;drawDaisy();save()});
+$('#daisy').addEventListener('keydown',e=>{const g=e.target.closest('g');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();S.dq=+g.dataset.i;drawDaisy()}});
+
+/* ---------- chronology game ---------- */
+const CH=[[552,'Түрік қағанатының құрылуы',3],[1219,'Отырар қорғанысының басталуы',4],[1465,'Қазақ хандығының құрылуы',5],[1723,'«Ақтабан шұбырынды»',5],[1729,'Аңырақай шайқасы',5],[1731,'Әбілқайыр ханның Ресей бодандығын қабылдауы',6],[1822,'Орта жүзде хандық биліктің жойылуы',6],[1837,'Кенесары Қасымұлы көтерілісінің басталуы',6],[1867,'«Уақытша ереже» бойынша әкімшілік реформа',6],[1916,'Ұлт-азаттық көтеріліс',7],[1917,'Алаш партиясының құрылуы',7],[1920,'Қырғыз (Қазақ) АКСР-інің құрылуы',8],[1936,'Қазақ КСР-інің құрылуы',8],[1941,'Ұлы Отан соғысының басталуы',8],[1954,'Тың игерудің басталуы',8],[1969,'Есік қорғанынан «Алтын адамның» табылуы',8],[1986,'Желтоқсан оқиғасы',8],[1991,'Қазақстан Республикасы Тәуелсіздігінің жариялануы',9],[1993,'Ұлттық валюта — теңгенің енгізілуі',9],[1995,'Қазақстан Республикасы Конституциясының қабылдануы',9],[1997,'Елорданың Ақмолаға көшуі',9]];
+const GR=[['all','Барлық кезең',()=>true],['old','VI–XVIII ғғ.',x=>x[0]<1800],['new','XIX–XX ғғ.',x=>x[0]>=1800&&x[0]<1991],['ind','1986 жылдан бері',x=>x[0]>=1986]];
+let G={g:'all',items:[],done:false};
+function newRound(){
+  const pool=CH.filter(GR.find(g=>g[0]===G.g)[2]).slice();
+  for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+  let it=pool.slice(0,Math.min(5,pool.length));
+  const sorted=()=>it.every((x,i)=>!i||x[0]>=it[i-1][0]);
+  let guard=0;while(sorted()&&it.length>1&&guard++<10)it=it.sort(()=>Math.random()-.5);
+  G.items=it;G.done=false;$('#gRes').textContent='';drawGame();
+}
+function drawGame(){
+  $('#gEra').innerHTML=GR.map(g=>chip('g',g[0],g[1],G.g===g[0])).join('');
+  const ok=G.items.map((x,i)=>G.items.filter(y=>y[0]<x[0]).length===i);
+  $('#game').innerHTML=G.items.map((x,i)=>`<li draggable="true" data-i="${i}" class="${G.done?(ok[i]?'ok':'bad'):''}"><span>${x[1]}${G.done?`<em>${x[0]} ж.</em>`:''}</span><span class="mv"><button type="button" data-mv="-1" aria-label="Жоғары">↑</button><button type="button" data-mv="1" aria-label="Төмен">↓</button></span></li>`).join('');
+}
+const gm=$('#game');let dragI=null;
+gm.addEventListener('click',e=>{const b=e.target.closest('[data-mv]');if(!b)return;const i=+b.closest('li').dataset.i,j=i+ +b.dataset.mv;if(j<0||j>=G.items.length)return;[G.items[i],G.items[j]]=[G.items[j],G.items[i]];G.done=false;$('#gRes').textContent='';drawGame()});
+gm.addEventListener('dragstart',e=>{const li=e.target.closest('li');dragI=+li.dataset.i;li.classList.add('drag')});
+gm.addEventListener('dragover',e=>e.preventDefault());
+gm.addEventListener('drop',e=>{e.preventDefault();const li=e.target.closest('li');if(!li||dragI==null)return;const j=+li.dataset.i,[x]=G.items.splice(dragI,1);G.items.splice(j,0,x);dragI=null;G.done=false;$('#gRes').textContent='';drawGame()});
+gm.addEventListener('dragend',()=>{dragI=null;$$('#game li').forEach(l=>l.classList.remove('drag'))});
+$('#gCheck').addEventListener('click',()=>{G.done=true;drawGame();const n=$$('#game li.ok').length;$('#gRes').textContent=n===G.items.length?`Керемет! ${n} / ${n}`:`${n} / ${G.items.length} дұрыс`});
+$('#gNew').addEventListener('click',newRound);
+$('#gEra').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;G.g=c.dataset.v;newRound()});
+newRound();
+$('#algo').innerHTML=[['Тақырып','Тақырыпты жазу немесе дәуірден таңдау',0],['Мақсат','Оқу мақсатын жазу: деңгей мен критерий анықталады',1],['Концепт','Тарихи концептілерді белгілеу',2],['Әдіс','Үш кезеңге әдіс таңдау немесе ауыстыру',3],['Сапа','Сапа индексін тексеріп, кемшілікті түзету',4],['Сабақ','Жұмыс парағын тарату, тақтаға көрсету, ойын',5]].map(([a,b,k])=>`<div style="--c:${L[k].c}"><b>${a}</b><span>${b}</span></div>`).join('');
+
+/* ---------- add to lesson (global) ---------- */
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(!a)return;e.stopPropagation();const m=M.find(x=>x.id===a.dataset.add),lv=lvl(),i=m.lv.includes(lv)?1:Math.min(...m.lv)<=Math.min(lv,1)?0:2;S.pick[i]=m.id;save();a.textContent=`Қосылды: ${i+1}-кезең ✓`},true);
+
+/* ---------- choose ---------- */
+const TT=[[0,'Кез келген'],[8,'10 минутқа дейін'],[15,'15 минутқа дейін'],[20,'20 минутқа дейін']];
+function renderChoose(){
+  if(!S.ch)S.ch={l:lvl(),c:'',f:'',t:0};const q=S.ch;
+  $('#ch-l').innerHTML=L.map((l,k)=>chip('l',k,l.n,q.l===k,l.c)).join('');
+  $('#ch-c').innerHTML=chip('c','','Маңызды емес',q.c==='')+C.map(c=>chip('c',c.id,c.n,q.c===c.id,c.c)).join('');
+  $('#ch-f').innerHTML=chip('f','','Кез келген',q.f==='')+FF.map(x=>chip('f',x,x,q.f===x)).join('');
+  $('#ch-t').innerHTML=TT.map(([v,n])=>chip('t',v,n,q.t===v)).join('');
+  const sc=m=>(m.lv.includes(q.l)?50:m.lv.some(x=>Math.abs(x-q.l)===1)?20:0)+(!q.c?30:m.cn.includes(q.c)?30:0)+(!q.f?10:m.f===q.f?10:0)+(!q.t?10:m.t<=q.t?10:0);
+  const r=M.map(m=>({m,s:sc(m)})).sort((a,b)=>b.s-a.s||a.m.t-b.m.t),top=r.slice(0,3),rest=r.slice(3).filter(x=>x.s>=50);
+  const t=T();
+  $('#ch-out').innerHTML=`<h3 style="font-weight:700;margin-bottom:12px">Ұсынылатын әдістер</h3><div class="rec">${top.map((x,i)=>`<div class="rc" style="--c:${L[x.m.lv.includes(q.l)?q.l:x.m.lv[0]].c}"><div class="top"><h3>${i+1}. ${x.m.n}</h3><span class="pct">${x.s}%</span></div><div class="mbar"><i style="width:${x.s}%"></i></div><div class="meta" style="margin:0">${x.m.f} жұмыс · ${x.m.t} мин · ${x.m.r}</div><p>${x.m.d}</p><div>${lvTags(x.m)}${cnTags(x.m)}</div>${pc(x.m)}<details><summary>Тапсырма үлгісі мен қадамдары</summary><div class="task">${esc(x.m.task(t))}</div><ol>${x.m.s.map(y=>`<li>${y}</li>`).join('')}</ol></details><div class="acts" style="margin-top:auto"><button type="button" class="b g sm" data-add="${x.m.id}">Сабаққа қосу</button></div></div>`).join('')}</div>
+   ${rest.length?`<h3 style="font-weight:700;margin-bottom:12px">Тағы сәйкес келетіндер</h3><div class="grid">${rest.map(x=>`<div class="card"><div class="top" style="display:flex;justify-content:space-between;gap:8px"><b>${x.m.n}</b><span class="meta" style="margin:0">${x.s}%</span></div><div class="meta">${x.m.f} · ${x.m.t} мин</div>${pc(x.m)}<button type="button" class="b l sm" data-add="${x.m.id}">Сабаққа қосу</button></div>`).join('')}</div>`:''}`;
+}
+$('#v-choose').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const k=c.dataset.k,v=c.dataset.v;S.ch[k]=(k==='l'||k==='t')?+v:v;renderChoose();save()});
+
+/* ---------- quick params on home ---------- */
+function renderQuick(){
+  if(document.activeElement!==$('#q-topic'))$('#q-topic').value=S.topic;
+  if(document.activeElement!==$('#q-obj'))$('#q-obj').value=S.obj;
+  const d=detect(S.obj),p=plan(),t=T();
+  $('#q-out').innerHTML=`<div class="det" style="margin-top:0">${d?`Анықталған етістік: <b>«${esc(d.w)}»</b> → ${L[d.k].n} деңгейі`:'Етістік табылмады — мақсатты етістікпен аяқтаңыз.'}</div>
+   <span class="sub" style="margin-top:0">Блум деңгейі</span><div class="ladder">${L.map((l,k)=>`<div><span style="width:${(k+1)*14}%;background:${k<=p.lv?l.c:'var(--line)'}"></span>${k===p.lv?`<b>${l.n}</b>`:l.n}</div>`).join('')}</div>
+   <span class="sub">Тарихи концептілер</span><div>${p.cs.size?[...p.cs].map(c=>`<span class="tag">${CN[c].n}</span>`).join(''):'<span class="note">Мақсаттан анықталмады — толық құрастыруда таңдаңыз</span>'}</div>
+   <span class="sub">Бағалау критерийі</span><div class="task" style="margin-top:0">Білім алушы «${esc(t)}» тақырыбы бойынша ${L[p.lv].cr}.</div>
+   <span class="sub">Әдіс-тәсілдер мен тапсырмалар</span><div class="qm">${p.st.map(s=>`<div><i style="background:${L[s.lk].c}">${s.i+1}</i><span><b>${s.m.n}</b><small>${s.n} · ${L[s.lk].n} · ${s.time}</small></span></div>`).join('')}</div>
+   <div class="acts" style="margin-top:0"><button type="button" class="b t" id="qFull">Толық сабақ жоспарын ашу</button><button type="button" class="b l" id="qEdit">Әдістерді өзгерту</button></div>`;
+}
+$('#q-topic').addEventListener('input',e=>{S.topic=e.target.value;save();renderQuick()});
+$('#q-obj').addEventListener('input',e=>{S.obj=e.target.value;S.ml=null;S.cons=null;resetPlan();save();renderQuick()});
+$('#q-out').addEventListener('click',e=>{if(e.target.id==='qFull'){S.step=4;S.tab=0;save();go('build')}if(e.target.id==='qEdit'){S.step=3;save();go('build')}});
+
+/* ---------- boot ---------- */
+$('#m-q').value=S.q;$('#t-topic').value=S.topic;
+renderBloom();route();
+(document.fonts?document.fonts.ready:Promise.resolve()).then(hero3d,hero3d);
+}
+</script>
+</body>
+</html>
