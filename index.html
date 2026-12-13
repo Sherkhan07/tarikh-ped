@@ -312,6 +312,17 @@ th{background:var(--pan)}
 .wt th{background:var(--pan);text-align:left;padding:8px;border:1px solid var(--line)}
 .wt td{border:1px solid var(--line);height:34px;padding:6px}
 .bi mark{background:light-dark(#fbe7a6,#6b5414);color:inherit;border-radius:3px;padding:0 2px}
+.btk{border:2px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px}
+.lvx{display:flex;flex-wrap:wrap;gap:6px}
+.lvx button{border:2px solid var(--c);background:none;border-radius:999px;padding:6px 12px;font-weight:600;cursor:pointer;min-height:38px;font-size:14px}
+.lvx button[aria-pressed=true]{background:var(--c);color:#fff}
+.lvd{margin:0;font-size:15px}
+.wt.ed td{padding:0;height:auto}
+.wt.ed textarea{width:100%;border:0;background:transparent;padding:8px;resize:vertical;min-height:52px;font-size:15px;display:block}
+.wt.ed textarea:focus{outline:2px solid var(--gold);outline-offset:-2px;background:light-dark(#fffbea,#2a2410)}
+.bf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.bf label,.bw{display:grid;gap:4px;font-size:14px;font-weight:600}
+.bf input,.bw input,.bw textarea{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card);font-weight:400;width:100%}
 .more{display:flex;justify-content:center;margin-top:16px}
 .bank-hint{background:var(--pan);border-radius:12px;padding:14px 16px;margin-top:14px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 @media(max-width:760px){.gs{max-width:none;width:100%;order:3}.bi .bd{padding-left:16px}}
@@ -1310,8 +1321,8 @@ let FAV=[];try{FAV=JSON.parse(localStorage.getItem('ob-fav')||'[]')}catch(e){}
 const BK=(window.M600||[]).map(([id,n,d,st,tb,rows,img])=>{
   const ci=+id[0]-1,no=+id.slice(2),b=Math.min(4,Math.floor((no-1)/20)),lv=new Set(BBL[b]),f=fold(n);
   if(/(^|[\s«])(тап|ата)|сайкестендир|белгиле|тизим|карточка|викторина|санатта/.test(f))lv.add(0);
-  if(/багала|рейтинг|сот|пикиртала|дебат|сенимди|маныздылыгы/.test(f))lv.add(4);
-  if(/жоба|эссе|курастыр|модел|музей|газет|подкаст|макала|корытынды/.test(f))lv.add(5);
+  if(/багала|рейтинг|сот|пикиртала|дебат|сенимди|маныздылыгы/.test(f))lv.add(5);
+  if(/жоба|эссе|курастыр|модел|музей|газет|подкаст|макала|корытынды/.test(f))lv.add(4);
   const hdr=tb?(Array.isArray(tb[0])?tb[0]:tb):null;
   return {id,n,d,st,hdr,rows,img,ci,c:BC[ci],b,lv:[...lv].sort(),ix:fold([id,n,d,...st,...(hdr||[])].join(' ')),fn:f};
 });
@@ -1340,20 +1351,47 @@ function renderBank(){
     :`<div class="card"><b>Ештеңе табылмады.</b><p>Сөзді қысқартып көріңіз (мысалы, «салыстыр»), не сүзгіні тазалаңыз.</p></div>`;
   $('#bk-out').dataset.toks=JSON.stringify(toks);
 }
+let BANS={};try{BANS=JSON.parse(localStorage.getItem('ob-bans')||'{}')}catch(e){}
+const saveBans=()=>{try{localStorage.setItem('ob-bans',JSON.stringify(BANS))}catch(e){}};
+const bcols=x=>x.hdr||['Сызба бөлігі','Мазмұны','Дерек'];
+const bAns=x=>BANS[x.id]||(BANS[x.id]={k:(S.bq.l>=0?S.bq.l:x.lv.includes(2)?2:x.lv[0]),topic:'',cells:[],txt:{}});
+/* Әр деңгей: не істейді (әрекет), тапсырма мәтіні, жауап түрі: f=өрістер, w=мәтін, t=кесте */
+const BLT=[
+ {a:'Еске түсіреді, атайды',w:'f',t:(x,tp,h)=>`«${tp}» тақырыбы бойынша сызбаның әр бөлігіне${h} бір нақты факт жазыңыз: дата, атау не тұлға.`},
+ {a:'Өз сөзімен түсіндіреді',w:'w',t:(x,tp,h)=>`«${x.n}» не үшін қолданылады? Сызба бөліктерінің${h} бір-бірімен қалай байланысатынын өз сөзіңізбен түсіндіріп, бір мысал келтіріңіз. Кесте толтырылмайды.`},
+ {a:'Жаңа тақырыпқа қолданады',w:'t',t:(x,tp,h)=>`Әдісті жаңа тақырыпқа қолданыңыз: «${tp}» бойынша кестені өзіңіз толтырыңыз. Әр жолға кемінде бір дерек көрсетіңіз.`},
+ {a:'Бөлшектеп, байланысын ашады',w:'tw',l:'Талдау: қай бөлік неге әсер етті, қандай заңдылық көрінеді?',t:(x,tp,h)=>`«${tp}» бойынша кестені толтырыңыз, содан соң бөліктер арасындағы байланысты талдаңыз.`},
+ {a:'Жаңа өнім құрастырады',w:'tw',l:'Өнім: зерттеу тұжырымы, постер не эссе жоспары',t:(x,tp,h)=>`Кесте деректерін пайдаланып, «${tp}» бойынша өз өніміңізді құрастырыңыз.`},
+ {a:'Өлшеммен баға береді',w:'tw',l:'Бағалау: қай дәлел ең сенімді, қандай қарсы уәж бар, қандай өлшемге сүйендіңіз?',t:(x,tp,h)=>`«${tp}» бойынша кестені толтырып, қорытындыңызды өлшем арқылы бағалаңыз.`}
+];
+function bankTask(x){
+  const A=bAns(x),k=A.k,lv=BLT[k],tp=A.topic||T(),cols=bcols(x),rows=x.rows||4,h=x.hdr?` (${cols.join(', ')})`:'';
+  const cell=(r,c)=>esc((A.cells[r]||[])[c]||'');
+  const table=`<div class="scroll"><table class="wt ed"><thead><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${Array.from({length:rows},(_,r)=>`<tr>${cols.map((_,c)=>`<td><textarea rows="2" data-cell="${r},${c}" aria-label="${esc(cols[c])}, ${r+1}-жол">${cell(r,c)}</textarea></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const fields=`<div class="bf">${cols.map((c,i)=>`<label><span>${esc(c)}</span><input type="text" data-cell="0,${i}" value="${cell(0,i)}"></label>`).join('')}</div>`;
+  const ta=(lab)=>`<label class="bw"><span>${esc(lab)}</span><textarea rows="4" data-txt="${k}">${esc(A.txt[k]||'')}</textarea></label>`;
+  return `<div class="lvx">${L.map((l,i)=>`<button type="button" data-blv="${i}" aria-pressed="${i===k}" style="--c:${l.c}">${l.n}${x.lv.includes(i)?' •':''}</button>`).join('')}</div>
+   <p class="lvd"><b style="color:${L[k].c}">${L[k].n}:</b> ${lv.a.toLowerCase()}. ${esc(L[k].d)} <span class="note">• — осы әдіске ұсынылатын деңгей</span></p>
+   ${k>=2?`<label class="bw"><span>Тақырып</span><input type="text" data-btopic="1" value="${esc(A.topic)}" placeholder="${esc(T())}"></label>`:''}
+   <div class="task" style="margin:0">${esc(lv.t(x,tp,h))}</div>
+   ${lv.w==='f'?fields:lv.w==='w'?ta('Түсіндірме'):lv.w==='t'?table:table+ta(lv.l)}`;
+}
 function bankBody(x){
-  const G=window.M600G,toks=JSON.parse($('#bk-out').dataset.toks||'[]'),cn=CN[x.c].n,t=T();
-  const tbl=x.hdr?`<div class="scroll"><table class="wt"><thead><tr>${x.hdr.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${Array.from({length:x.rows||4},()=>`<tr>${x.hdr.map(()=>'<td></td>').join('')}</tr>`).join('')}</tbody></table></div>`:'';
+  const G=window.M600G,toks=JSON.parse($('#bk-out').dataset.toks||'[]');
   return `<div><b>Мақсаты:</b> ${esc(Object.values(G.goal)[x.ci]||'')}</div>
    <div><b>Қолдану қадамдары</b><ol>${x.st.map(s=>`<li>${hl(s,toks)}</li>`).join('')}</ol></div>
-   <div><b>Сызба немесе жұмыс кестесі</b>${x.img?`<img src="data/img/${x.img}" alt="${esc(x.n)}: толтырылатын сызба" loading="lazy">`:''}${tbl}</div>
+   ${x.img?`<div><b>Сызба үлгісі</b><img src="data/img/${x.img}" alt="${esc(x.n)}: толтырылатын сызба" loading="lazy"></div>`:''}
+   <div class="btk"><b>Деңгейге сай тапсырма</b><div class="btask">${bankTask(x)}</div></div>
    <div class="note"><b>Толтыру түсіндірмесі:</b> ${esc(G.fill)}<br><b>Күтілетін нәтиже:</b> ${esc(G.res)}</div>
-   <div class="acts" style="margin-top:0"><button type="button" class="b g sm" data-bcopy="${x.id}">Жұмыс парағын көшіру</button><button type="button" class="b l sm" data-bfav="${x.id}">${FAV.includes(x.id)?'★ Таңдаулыда':'☆ Таңдаулыға қосу'}</button></div>`;
+   <div class="acts" style="margin-top:0"><button type="button" class="b g sm" data-bcopy="${x.id}">Жұмыс парағын көшіру</button><button type="button" class="b l sm" data-bclr="${x.id}">Жауаптарды тазалау</button><button type="button" class="b l sm" data-bfav="${x.id}">${FAV.includes(x.id)?'★ Таңдаулыда':'☆ Таңдаулыға қосу'}</button></div>`;
 }
 function bankWS(x){
-  const t=T(),cols=x.hdr||[];
-  const h=`<h2>${esc(x.n)}</h2><p><b>Тақырып:</b> ${esc(t)} · <b>Концепт:</b> ${CN[x.c].n}</p><p>${esc(x.d)}</p><ol>${x.st.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${cols.length?`<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%"><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>${Array.from({length:x.rows||4},()=>`<tr>${cols.map(()=>'<td>&nbsp;</td>').join('')}</tr>`).join('')}</table>`:''}<p>Қорытынды: ____________________________________________</p>`;
-  const tx=[x.n,`Тақырып: ${t} · Концепт: ${CN[x.c].n}`,x.d,...x.st.map((s,i)=>`${i+1}. ${s}`),cols.length?cols.join(' | '):'','Қорытынды: ______________________'].join('\n');
-  return [h,tx];
+  const A=bAns(x),k=A.k,lv=BLT[k],tp=A.topic||T(),cols=bcols(x),rows=lv.w==='f'?1:(x.rows||4),h=x.hdr?` (${cols.join(', ')})`:'',task=lv.t(x,tp,h);
+  const val=(r,c)=>(A.cells[r]||[])[c]||'';
+  const hasT=lv.w!=='w',hasW=lv.w==='w'||lv.w==='tw',txt=A.txt[k]||'';
+  const html=`<h2>${esc(x.n)}</h2><p><b>Тақырып:</b> ${esc(tp)} · <b>Концепт:</b> ${CN[x.c].n} · <b>Деңгей:</b> ${L[k].n}</p><p>${esc(x.d)}</p><p><b>Тапсырма:</b> ${esc(task)}</p>${hasT?`<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%"><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>${Array.from({length:rows},(_,r)=>`<tr>${cols.map((_,c)=>`<td>${esc(val(r,c))||'&nbsp;'}</td>`).join('')}</tr>`).join('')}</table>`:''}${hasW?`<p><b>${esc(lv.l||'Түсіндірме')}:</b> ${esc(txt)||'____________________________________________'}</p>`:''}`;
+  const tx=[x.n,`Тақырып: ${tp} · Концепт: ${CN[x.c].n} · Деңгей: ${L[k].n}`,x.d,`Тапсырма: ${task}`,...(hasT?[cols.join(' | '),...Array.from({length:rows},(_,r)=>cols.map((_,c)=>val(r,c)||'___').join(' | '))]:[]),...(hasW?[`${lv.l||'Түсіндірме'}: ${txt||'___'}`]:[])].join('\n');
+  return [html,tx];
 }
 const toggleFav=id=>{const i=FAV.indexOf(id);if(i<0)FAV.push(id);else FAV.splice(i,1);try{localStorage.setItem('ob-fav',JSON.stringify(FAV))}catch(e){}const fb=$('#bf-f button');if(fb){fb.querySelector('em').textContent=FAV.length;fb.disabled=!FAV.length&&!S.bq.fav}};
 let bkT;
@@ -1361,11 +1399,18 @@ $('#bk-q').addEventListener('input',e=>{S.bq.q=e.target.value;BSHOW=30;clearTime
 $('#gs').addEventListener('submit',e=>{e.preventDefault()});
 $('#gs-q').addEventListener('input',e=>{S.bq.q=e.target.value;BSHOW=30;if(location.hash!=='#bank')go('bank');else{$('#bk-q').value=S.bq.q;renderBank()}});
 $('#gs-q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go('bank');setTimeout(()=>{$('#bk-q').focus()},0);e.target.value=''}});
+$('#v-bank').addEventListener('input',e=>{const it=e.target.closest('.bi');if(!it||e.target.id==='bk-q')return;const x=BK.find(y=>y.id===it.dataset.id),A=bAns(x),t=e.target;
+  if(t.dataset.cell){const [r,c]=t.dataset.cell.split(',').map(Number);(A.cells[r]=A.cells[r]||[])[c]=t.value}
+  else if(t.dataset.txt)A.txt[t.dataset.txt]=t.value;
+  else if(t.dataset.btopic){A.topic=t.value;const tk=it.querySelector('.btask .task');if(tk)tk.textContent=BLT[A.k].t(x,A.topic||T(),x.hdr?` (${x.hdr.join(', ')})`:'')}
+  saveBans()});
 $('#v-bank').addEventListener('toggle',e=>{const d=e.target;if(!d.classList||!d.classList.contains('bi')||!d.open)return;const bd=d.querySelector('.bd');if(!bd.innerHTML)bd.innerHTML=bankBody(BK.find(x=>x.id===d.dataset.id))},true);
 $('#v-bank').addEventListener('click',async e=>{
   const fv=e.target.closest('[data-fav]');if(fv){e.preventDefault();toggleFav(fv.dataset.fav);fv.setAttribute('aria-pressed',FAV.includes(fv.dataset.fav));return}
   const bf=e.target.closest('[data-bfav]');if(bf){toggleFav(bf.dataset.bfav);const on=FAV.includes(bf.dataset.bfav);bf.textContent=on?'★ Таңдаулыда':'☆ Таңдаулыға қосу';const st=bf.closest('.bi').querySelector('.st');st.setAttribute('aria-pressed',on);return}
   const cp=e.target.closest('[data-bcopy]');if(cp){const [h,tx]=bankWS(BK.find(x=>x.id===cp.dataset.bcopy));let ok=false;try{if(window.ClipboardItem&&navigator.clipboard.write){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([tx],{type:'text/plain'})})]);ok=true}}catch(_){}if(!ok)try{await navigator.clipboard.writeText(tx);ok=true}catch(_){}cp.textContent=ok?'Көшірілді — Word-қа қойыңыз':'Көшіру мүмкін болмады';return}
+  const bl=e.target.closest('[data-blv]');if(bl){const it=bl.closest('.bi'),x=BK.find(y=>y.id===it.dataset.id);bAns(x).k=+bl.dataset.blv;saveBans();it.querySelector('.btask').innerHTML=bankTask(x);return}
+  const bc=e.target.closest('[data-bclr]');if(bc){const it=bc.closest('.bi'),x=BK.find(y=>y.id===it.dataset.id),k=bAns(x).k;BANS[x.id]={k,topic:'',cells:[],txt:{}};saveBans();it.querySelector('.btask').innerHTML=bankTask(x);return}
   if(e.target.id==='bk-more'){BSHOW+=30;renderBank();return}
   if(e.target.id==='breset'){S.bq={q:'',c:'',l:-1,b:-1,fav:false};$('#bk-q').value='';BSHOW=30;renderBank();save();return}
   if(e.target.id==='bk-mine'){bankMine();return}
